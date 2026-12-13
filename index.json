@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reed-Solomon correlated agreement: the small terms t+1 and d(t+1) are attained at every length; lines three steps past exact",
       "status": "credited",
-      "points": "720",
+      "points": "780",
       "walletTotalPoints": {
         "impact_points": "536",
         "initial_points": "6887",
@@ -35,15 +35,15 @@
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "60",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-648-341fb59df59a-8776071c1f8f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 180,
         "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "120",
+        "returned_points": "60",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-648-341fb59df59a-8776071c1f8f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:32:36.832Z",
+      "updatedAt": "2026-12-13T23:32:41.761Z",
       "commentId": 7681441423,
       "needsResume": true
     },
