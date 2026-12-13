@@ -15,6 +15,23 @@
       "title": "Summit T5.2/T5.4: cubic centre x^3 vs RS(q,2) exact agreement spectrum in every characteristic, characteristic-three gap at agreement 2",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-theory",
+        "returned_points": "30",
+        "total_award_budgets": "116675",
+        "total_awarded": "116150",
+        "total_impact_points": "4321",
+        "total_initial_points": "111829",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18789",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-628-e6ca41d5d1a6-b9d33e47dbb2.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T18:56:33.809Z",
+      "updatedAt": "2026-12-13T18:56:38.264Z",
       "commentId": 7676346739,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-608-c34848e7f0d5-2a0854207292",
