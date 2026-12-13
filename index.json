@@ -15,13 +15,30 @@
       "title": "Summit T2: third-order inverse-chi integral spectrum on all 155 three-planes",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-theory",
+        "returned_points": "30",
+        "total_award_budgets": "128900",
+        "total_awarded": "128375",
+        "total_impact_points": "5188",
+        "total_initial_points": "123187",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20367",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-680-25adb3fdbfe8-5fd34c08557d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:45:51.233Z",
+      "updatedAt": "2026-12-13T23:45:56.460Z",
       "commentId": 7679305057,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-445-b46ae1646809-b4cec31877f6",
