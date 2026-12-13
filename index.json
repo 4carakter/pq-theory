@@ -15,6 +15,23 @@
       "title": "Summit T5.3: subfield-centre Reed-Solomon lists collapse under extension of scalars at agreement k, exact excess at k-1",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "pq-theory",
+        "returned_points": "95",
+        "total_award_budgets": "123025",
+        "total_awarded": "122500",
+        "total_impact_points": "4760",
+        "total_initial_points": "117740",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "19620",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-632-2f6f5956869c-75d20e97532b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49157829753",
-      "updatedAt": "2026-12-13T21:17:06.243Z",
+      "updatedAt": "2026-12-13T21:17:10.285Z",
       "commentId": 7678683401,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-665-1c3574608045-a7dcef5a71ec",
