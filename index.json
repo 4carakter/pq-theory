@@ -15,6 +15,23 @@
       "title": "T5.2: exact beyond-Johnson list size for RS(q-2,2) at agreement 3 in characteristic 2: x^3 attains the universal maximum n(n-2)/6",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "252",
+        "initial_points": "7344",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7596",
+        "problem": "pq-theory",
+        "returned_points": "1284",
+        "total_award_budgets": "124100",
+        "total_awarded": "123575",
+        "total_impact_points": "4760",
+        "total_initial_points": "118815",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "19835",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-646-87816caec5d3-38eae61dbe1d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T21:55:16.253Z",
+      "updatedAt": "2026-12-13T21:55:19.981Z",
       "commentId": 7680390030,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-668-38d4a91bb798-2de8e9b452b0",
