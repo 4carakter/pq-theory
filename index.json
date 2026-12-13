@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5.2: a dimension-two Reed-Solomon code has four codewords at the generalized Singleton radius iff its domain has three pairs of one involution",
       "status": "credited",
-      "points": "520",
+      "points": "607",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1525",
@@ -35,15 +35,15 @@
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "87",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-642-6b7478cc5cd3-8af188bf4a84",
-        "status": "provisional",
+        "status": "settled",
         "budget": 130,
         "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "43",
+        "returned_points": "87",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-642-6b7478cc5cd3-8af188bf4a84.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T19:52:16.615Z",
+      "updatedAt": "2026-12-13T19:52:21.825Z",
       "commentId": 7677127924,
       "needsResume": true
     },
