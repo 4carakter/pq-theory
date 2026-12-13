@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: thirteen Keccak-f[1600] differential trail states weigh at least 150 (up from 135)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-657-6bd1545fde55-03f448ef69ab.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T21:22:01.374Z",
+      "updatedAt": "2026-12-13T21:22:05.024Z",
       "commentId": 7678846438,
       "needsResume": true
     },
