@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5: multi-round adaptive FRI cumulative error budget telescopes to |D0|-|DR| under history filtering",
       "status": "credited",
-      "points": "260",
+      "points": "262",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "2755",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-495-666b6a72e6a7-30cf98033555",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "63",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-495-666b6a72e6a7-30cf98033555.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T20:10:58.006Z",
+      "updatedAt": "2026-12-13T20:11:03.740Z",
       "commentId": 7678917618,
       "needsResume": true
     },
