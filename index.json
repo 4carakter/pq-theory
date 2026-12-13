@@ -15,6 +15,23 @@
       "title": "T5.2: Sharp RS line-list tradeoff around a high-agreement decoder, attained at 18 and 4 on 27 sites",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "pq-theory",
+        "returned_points": "140",
+        "total_award_budgets": "125525",
+        "total_awarded": "125000",
+        "total_impact_points": "4920",
+        "total_initial_points": "120080",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "19960",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-671-5aa26a1f537f-d69b94af2a33.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T22:57:14.801Z",
+      "updatedAt": "2026-12-13T22:57:18.620Z",
       "commentId": 7678648007,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-672-9b8446e4a137-c86bb09d40e0",
