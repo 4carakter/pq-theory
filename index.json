@@ -13,13 +13,18 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4: every five-round Keccak-f[1600] differential trail has weight at least 50 (up from 49)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-92-c3036d38492c-226234d37f41",
+        "pr-140-d777f971c78a-0b5b5824db6b",
+        "pr-292-f2a764b4411f-9484c355db23",
+        "pr-420-5984b990184c-d4a9bf0ebea4"
+      ],
       "report": "reports/pr-607-173b76ba6ca5-b87232d09880.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T20:08:54.589Z",
+      "updatedAt": "2026-12-13T20:08:59.067Z",
       "commentId": 7678124767,
       "needsResume": true
     },
