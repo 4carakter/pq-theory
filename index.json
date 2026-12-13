@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-676-3c65754bc57e-ab2c6bee074e",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 676,
+      "head": "3c65754bc57e57b3bd4ecc50bde0be7b13a93130",
+      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2.4: nine Keccak-f[1600] differential trail states weigh at least 111, and 3k states at least 37k for every k >= 2",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
+      "report": "reports/pr-676-3c65754bc57e-ab2c6bee074e.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
+      "updatedAt": "2026-12-13T23:20:34.171Z",
+      "commentId": 7679035002,
+      "needsResume": true
+    },
+    {
       "id": "pr-678-2b73e02ae644-75a013e53798",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -49,31 +74,6 @@
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
       "updatedAt": "2026-12-13T23:18:14.537Z",
       "commentId": 7681441423,
-      "needsResume": true
-    },
-    {
-      "id": "pr-676-3c65754bc57e-ab2c6bee074e",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 676,
-      "head": "3c65754bc57e57b3bd4ecc50bde0be7b13a93130",
-      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2.4: nine Keccak-f[1600] differential trail states weigh at least 111, and 3k states at least 37k for every k >= 2",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-493-7821c862bc7b-8b0e4b393e76"
-      ],
-      "report": "reports/pr-676-3c65754bc57e-ab2c6bee074e.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:16:07.611Z",
-      "commentId": 7679035002,
       "needsResume": true
     },
     {
