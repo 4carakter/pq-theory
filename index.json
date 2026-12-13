@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-678-2b73e02ae644-75a013e53798",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
+            "points": "86",
+            "reason_excerpt": "The downstream proof verifiably uses #642 in its body. The downstream statement is built on #642's definitions HasList, HasAvgList and Inv6. Its lemma tight_of applies RSListThree.result, items 1 and 2, to every domain. That turns 'not Inv6 D' into the two list-decoding statements of Tight: no four lines at total distance 3(n-2), and four lines within radius r iff 4r > 3(n-2). These are the Reed-Solomon list-decoding conclusions at every radius and in average-radius form. #642 is a new, nontrivial characterization, not replaceable routine infrastructure, and without it the downstream result wo",
+            "reason_hash": "65fa3e7633a5f067d2c1eb161fef6294be35d6db533620672495783ab1eeb19d"
+          }
+        ],
+        "reason": "Only one eligible dependency exists, #642, and its proof-body use is verified. It supplies the definitions and the main equivalence that give the downstream explicit domains their meaning for Reed-Solomon list decoding at all radii. That is substantive, non-routine reuse, so it earns band 2. It is not band 3: the key new argument, the no-involution factorization, is independent of #642, and the use is a single application. Two bands is within the three-band ceiling and uses 86 of the 130 reserve points. The remainder returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-642-6b7478cc5cd3-8af188bf4a84"
       ],
       "report": "reports/pr-678-2b73e02ae644-75a013e53798.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:31:28.234Z",
+      "updatedAt": "2026-12-13T23:31:31.990Z",
       "commentId": 7679178504,
       "needsResume": true
     },
