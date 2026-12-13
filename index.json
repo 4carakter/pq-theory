@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-676-3c65754bc57e-ab2c6bee074e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the six-state bound supplies the k=2 case and induction blocks, while the light-core classification and both junction lemmas supply the weight-42 constraints used in the nine-state case split. These structural constraints enable 111 rather than the 106 obtainable by concatenating the earlier numeric bounds alone; replacing them requires comparable structural reasoning, not a routine substitution. This credits demonstrated formal-proof reuse, not discovery of a new cryptanalytic bound.",
+            "reason_hash": "818d281585e8d932c7024a20691055c422f24d41cd7bb271a5a4705e17ec44bd"
+          }
+        ],
+        "reason": "The evidence supports one band2 award, without separately counting the classification, junction lemmas, and six-state theorem as multiple impacts. The nine-state argument substantively extends the earlier machinery, so the reuse is not merely citation, artificial splitting, duplication, or circular attribution. Band3 is not warranted: the result is weaker than published bounds, the junction arguments closely follow earlier branches, and the general law is block composition. Two bands pay 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The up"
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-676-3c65754bc57e-ab2c6bee074e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:23:47.534Z",
+      "updatedAt": "2026-12-13T23:23:51.435Z",
       "commentId": 7679035002,
       "needsResume": true
     },
