@@ -20,7 +20,31 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-641-8b1c10a72f33-67100302c094",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-184-12c087671f93-1e3ab0135408",
+            "points": "160",
+            "reason_excerpt": "Substantive construction reuse: core_attain applies the earlier attainment lemma and consumes its fibre-domain cardinality and close-seed witnesses. The downstream family retains the specific words u = P^(M-1) - (sum Lambda) P^(M-2) and v = P^(M-2), extending their exceptional sets by C. Replacing this dependency requires reconstructing the polynomial attainment construction, not merely changing definitions or removing a citation. Credit is confined to this construction; the generalized core and new no-joint-fit argument remain downstream contributions.",
+            "reason_hash": "36220a142f81dbf516cf79a104dc0569f25ef326137ab0292431610779c1b3ea"
+          },
+          {
+            "band": 1,
+            "id": "pr-460-3457a9b5492d-411b5c4a477d",
+            "points": "80",
+            "reason_excerpt": "Useful, replaceable infrastructure is concretely used in attain_every_length: spare supplies prime-field fibre domains; pad_close and pad_no_joint transfer the core construction to exactly n points; and the line/curve dictionary connects those lemmas to the stated result. These operations support the every-length conclusions rather than merely appearing as imports. A modest infrastructure award recognizes the reused machinery without assigning discovery credit for inherited fibre-domain and padding mathematics or separately rewarding its constituent sources.",
+            "reason_hash": "f213637e1b96bf61cbacc65ea5d2df46692f68a1cb0abd81193d2872206edb35"
+          }
+        ],
+        "reason": "Allocate three bands total, paying 240 points from the existing 240-point reserve; the 960-point upfront payout and fixed 1200-point result budget remain unchanged. No award is made to pr-295-83af5db18b00-40729107addb: its actual contribution here is shared definitions, while its exact-count and Hankel results are not substantively applied. The uses wrapper does not establish additional mathematical impact for any dependency. The two awards cover distinct roles—construction and every-length infrastructure—without duplicating the downstream core extension, counting routine specializations separ"
+      },
       "dependencies": [
         "pr-184-12c087671f93-1e3ab0135408",
         "pr-295-83af5db18b00-40729107addb",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-641-8b1c10a72f33-67100302c094.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T19:37:48.459Z",
+      "updatedAt": "2026-12-13T19:37:53.032Z",
       "commentId": 7677177106,
       "needsResume": true
     },
