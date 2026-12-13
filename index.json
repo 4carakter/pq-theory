@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-676-3c65754bc57e-ab2c6bee074e",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 676,
+      "head": "3c65754bc57e57b3bd4ecc50bde0be7b13a93130",
+      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2.4: nine Keccak-f[1600] differential trail states weigh at least 111, and 3k states at least 37k for every k >= 2",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "62",
+        "initial_points": "1745",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1807",
+        "problem": "pq-theory",
+        "returned_points": "25",
+        "total_award_budgets": "126875",
+        "total_awarded": "126255",
+        "total_impact_points": "4920",
+        "total_initial_points": "121335",
+        "total_note_points": "0",
+        "total_reserved_points": "620",
+        "total_returned_points": "20135",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-676-3c65754bc57e-ab2c6bee074e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the six-state bound supplies the k=2 case and induction blocks, while the light-core classification and both junction lemmas supply the weight-42 constraints used in the nine-state case split. These structural constraints enable 111 rather than the 106 obtainable by concatenating the earlier numeric bounds alone; replacing them requires comparable structural reasoning, not a routine substitution. This credits demonstrated formal-proof reuse, not discovery of a new cryptanalytic bound.",
+            "reason_hash": "818d281585e8d932c7024a20691055c422f24d41cd7bb271a5a4705e17ec44bd"
+          }
+        ],
+        "reason": "The evidence supports one band2 award, without separately counting the classification, junction lemmas, and six-state theorem as multiple impacts. The nine-state argument substantively extends the earlier machinery, so the reuse is not merely citation, artificial splitting, duplication, or circular attribution. Band3 is not warranted: the result is weaker than published bounds, the junction arguments closely follow earlier branches, and the general law is block composition. Two bands pay 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The up"
+      },
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
+      "report": "reports/pr-676-3c65754bc57e-ab2c6bee074e.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
+      "updatedAt": "2026-12-13T23:28:45.126Z",
+      "commentId": 7679035002,
+      "needsResume": true
+    },
+    {
       "id": "pr-648-341fb59df59a-8776071c1f8f",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -89,70 +153,6 @@
       "updatedAt": "2026-12-13T23:26:03.395Z",
       "commentId": 7679178504,
       "creditDueAt": 1797204391981,
-      "needsResume": true
-    },
-    {
-      "id": "pr-676-3c65754bc57e-ab2c6bee074e",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 676,
-      "head": "3c65754bc57e57b3bd4ecc50bde0be7b13a93130",
-      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2.4: nine Keccak-f[1600] differential trail states weigh at least 111, and 3k states at least 37k for every k >= 2",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "62",
-        "initial_points": "1745",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1807",
-        "problem": "pq-theory",
-        "returned_points": "25",
-        "total_award_budgets": "126875",
-        "total_awarded": "126255",
-        "total_impact_points": "4920",
-        "total_initial_points": "121335",
-        "total_note_points": "0",
-        "total_reserved_points": "620",
-        "total_returned_points": "20135",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-676-3c65754bc57e-ab2c6bee074e",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the six-state bound supplies the k=2 case and induction blocks, while the light-core classification and both junction lemmas supply the weight-42 constraints used in the nine-state case split. These structural constraints enable 111 rather than the 106 obtainable by concatenating the earlier numeric bounds alone; replacing them requires comparable structural reasoning, not a routine substitution. This credits demonstrated formal-proof reuse, not discovery of a new cryptanalytic bound.",
-            "reason_hash": "818d281585e8d932c7024a20691055c422f24d41cd7bb271a5a4705e17ec44bd"
-          }
-        ],
-        "reason": "The evidence supports one band2 award, without separately counting the classification, junction lemmas, and six-state theorem as multiple impacts. The nine-state argument substantively extends the earlier machinery, so the reuse is not merely citation, artificial splitting, duplication, or circular attribution. Band3 is not warranted: the result is weaker than published bounds, the junction arguments closely follow earlier branches, and the general law is block composition. Two bands pay 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The up"
-      },
-      "dependencies": [
-        "pr-493-7821c862bc7b-8b0e4b393e76"
-      ],
-      "report": "reports/pr-676-3c65754bc57e-ab2c6bee074e.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:23:55.795Z",
-      "commentId": 7679035002,
       "needsResume": true
     },
     {
