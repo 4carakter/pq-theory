@@ -15,13 +15,30 @@
       "title": "Summit T1: exact adaptive grinding failure law in the QRPM -- hypergeometric ratio, independent of the adaptive strategy",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1575",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1575",
+        "problem": "pq-theory",
+        "returned_points": "315",
+        "total_award_budgets": "121925",
+        "total_awarded": "121400",
+        "total_impact_points": "4760",
+        "total_initial_points": "116640",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "19400",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-617-a3c7d653deef-92f80fe87fd7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49128909763",
-      "updatedAt": "2026-12-13T20:41:36.178Z",
+      "updatedAt": "2026-12-13T20:41:40.960Z",
       "commentId": 7678425958,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-639-d57bb520f0dc-a9baefeff50f",
