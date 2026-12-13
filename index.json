@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T1: QROM strong unforgeability of duty-lifted (leaf, message) leanXMSS, leaf-binding consequence, and sharp leaf-coordinate width boundary",
       "status": "credited",
-      "points": "960",
+      "points": "1040",
       "walletTotalPoints": {
         "impact_points": "1732",
         "initial_points": "20816",
@@ -35,15 +35,15 @@
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "80",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-670-177979adcf6b-44d27cf1d264",
-        "status": "provisional",
+        "status": "settled",
         "budget": 240,
         "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "160",
+        "returned_points": "80",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-670-177979adcf6b-44d27cf1d264.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T22:33:15.405Z",
+      "updatedAt": "2026-12-13T22:33:20.977Z",
       "commentId": 7678555594,
       "needsResume": true
     },
