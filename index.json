@@ -20,7 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-607-173b76ba6ca5-b87232d09880",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-420-5984b990184c-d4a9bf0ebea4",
+            "points": "31",
+            "reason_excerpt": "The proof body calls PR #420's lemmas in most of its branches: k4, kern6, p3plus, kk, d13_aff4_spec, d13_aff3, rows_same and rows_weight. It also uses rz, nrows_rz, theta_bits and bits_le inside the new thin-slice lemma and kerGrowth. The reuse is real and necessary, since the new proof only closes the residues PR #420 leaves at total 49. But the new record is largely an incremental extension of the same case analysis, and the reused lemmas are known infrastructure. That puts it at band 1, not a higher band.",
+            "reason_hash": "dc0c1425136b4c818bea12d1ee313a3f2a25f93c545bf0c208e7b08da1aad46d"
+          },
+          {
+            "band": 1,
+            "id": "pr-140-d777f971c78a-0b5b5824db6b",
+            "points": "31",
+            "reason_excerpt": "The proof body uses tri32 for the three-round split and outside_weight for the e-outside-kernel case. It also uses two8, nz, slices_transfer, round_rows and the Trail20 framework. slice_separate and two_bits_cost are needed in the thin-slice lemma, and the odd-run orientation step adapts fin64_two_transitions. The use is substantive but supporting infrastructure that could be re-derived, so band 1.",
+            "reason_hash": "7176b6d59883b69ea6200d7d7af65ef5ec49feb845d758db5b7a0e253e4f47aa"
+          },
+          {
+            "band": 1,
+            "id": "pr-92-c3036d38492c-226234d37f41",
+            "points": "31",
+            "reason_excerpt": "The proof body applies sixteen_le_rows, c4_14, no_single_of_kernel, two_le_R_lam_of_kernel, wWindow, c2_shape, c2B, fb and R_ge_A. These are the base of the new lemmas outside22 and kkGap and of the tight D+E=17 case. The reuse is real, but these are known three-round structural lemmas used as black-box infrastructure, so band 1.",
+            "reason_hash": "92deb86af10fb8fb1141e8af2b87bf1d76d8f87aa600209f87484b20fbe15212"
+          }
+        ],
+        "reason": "Three of the four dependencies are used in the proof body: PR #420, PR #140 and PR #92. Each earns band 1 as useful but replaceable known infrastructure. The new lemmas (thin-slice, outside22, kkGap) are the downstream contributor's own work. PR #292 gets no award: its theorem only appears as an unused conjunct in the final wrapper, and no lemma from it is applied in the proof body, so that is citation-style and transitive-support use. No band beyond 1 is justified for any record. All three bands are spent, within the global ceiling, and all four IDs are judged by the same standard regardless "
+      },
       "dependencies": [
         "pr-92-c3036d38492c-226234d37f41",
         "pr-140-d777f971c78a-0b5b5824db6b",
@@ -29,7 +60,7 @@
       ],
       "report": "reports/pr-607-173b76ba6ca5-b87232d09880.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T20:17:47.005Z",
+      "updatedAt": "2026-12-13T20:17:51.287Z",
       "commentId": 7678124767,
       "needsResume": true
     },
