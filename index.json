@@ -15,6 +15,23 @@
       "title": "T1.4: Exact spectrum and reconstruction threshold for affine compressed-oracle readout",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "26912",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "27229",
+        "problem": "pq-theory",
+        "returned_points": "5092",
+        "total_award_budgets": "116525",
+        "total_awarded": "116000",
+        "total_impact_points": "4321",
+        "total_initial_points": "111679",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18759",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-570-a26fd1e9dcc4-044ad722350a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T18:51:45.288Z",
+      "updatedAt": "2026-12-13T18:51:49.733Z",
       "commentId": 7677691916,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-630-f462f1fa1fdc-a485d80c60de",
