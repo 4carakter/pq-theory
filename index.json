@@ -15,6 +15,23 @@
       "title": "Summit T5: DeepFold multi-point DEEP quotienting, OOD-locked 2-to-1 RS folding CA, and exact |S|^d-(|S|-1)^d multi-round soundness",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "525",
+        "problem": "pq-theory",
+        "returned_points": "105",
+        "total_award_budgets": "119850",
+        "total_awarded": "119195",
+        "total_impact_points": "4561",
+        "total_initial_points": "114634",
+        "total_note_points": "0",
+        "total_reserved_points": "655",
+        "total_returned_points": "19054",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-428-c87fb4b73ac8-91908f68af6c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T19:47:59.953Z",
+      "updatedAt": "2026-12-13T19:48:03.337Z",
       "commentId": 7678706988,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
