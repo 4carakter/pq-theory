@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "pr-678-2b73e02ae644-75a013e53798",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 678,
+      "head": "2b73e02ae64488ecea46dad656cf7ed06b99e8c9",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5.2: explicit domains of every size on which a dimension-two Reed-Solomon code meets the generalized Singleton bound at list size three",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-642-6b7478cc5cd3-8af188bf4a84"
+      ],
+      "report": "reports/pr-678-2b73e02ae644-75a013e53798.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
+      "updatedAt": "2026-12-13T23:29:58.989Z",
+      "commentId": 7679178504,
+      "creditDueAt": 1797204391981,
+      "needsResume": true
+    },
+    {
       "id": "pr-676-3c65754bc57e-ab2c6bee074e",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -127,32 +153,6 @@
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
       "updatedAt": "2026-12-13T23:28:35.015Z",
       "commentId": 7681441423,
-      "needsResume": true
-    },
-    {
-      "id": "pr-678-2b73e02ae644-75a013e53798",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 678,
-      "head": "2b73e02ae64488ecea46dad656cf7ed06b99e8c9",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5.2: explicit domains of every size on which a dimension-two Reed-Solomon code meets the generalized Singleton bound at list size three",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-642-6b7478cc5cd3-8af188bf4a84"
-      ],
-      "report": "reports/pr-678-2b73e02ae644-75a013e53798.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:26:03.395Z",
-      "commentId": 7679178504,
-      "creditDueAt": 1797204391981,
       "needsResume": true
     },
     {
