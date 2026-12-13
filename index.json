@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-495-666b6a72e6a7-30cf98033555",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-28-5271d17e391a-eaf0844de353",
+            "points": "21",
+            "reason_excerpt": "Useful but replaceable protocol infrastructure. The downstream proof uses the exact adaptive passSet, cosetFold and ioppAcceptCard definitions, tower cardinality and projection lemmas, and history-congruence helpers; its tape and query counting also adapts this record's framework. These support a bound for the actual earlier protocol, rather than merely supplying terminology. This is modest infrastructure impact for known mathematics, not discovery credit. The vacuous uses wrapper around the headline theorem earns no credit.",
+            "reason_hash": "5b444ca72e16275f3b93c1119c42c3991a1482efd752e57c0702876f9774d93e"
+          },
+          {
+            "band": 2,
+            "id": "pr-358-08c96a3dae9e-ffbad0c6ea98",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the sharp curve theorem. In clean_seed, the downstream proof applies its exact threshold d*|D| < |A| to obtain joint low-degree fits, then excludes at most d exceptional seeds per site. Uniqueness identifies the decoder at a remaining seed, retaining every matching original point despite non-uniform history filtering. history_bound uses that retained weight to derive the shrunken-domain bad-challenge bound. A generic correlated-agreement result with a weaker threshold would not deliver the stated constant without additional mathematics. The downstream clean-seed extension ",
+            "reason_hash": "99cb7bc687cbc859b879e6317ac55fa60af95441e380139175eab0c555af44e9"
+          }
+        ],
+        "reason": "The evidence supports two distinct mathematical roles, not citation-only use or artificially split versions of one contribution. No circular attribution or duplicate award is supported. Three bands allocate 63 points from the existing 65-point reserve; 2 points return to the downstream contributor. The 260-point upfront payout remains unchanged, with no new points or recursive propagation."
+      },
       "dependencies": [
         "pr-28-5271d17e391a-eaf0844de353",
         "pr-358-08c96a3dae9e-ffbad0c6ea98"
       ],
       "report": "reports/pr-495-666b6a72e6a7-30cf98033555.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T20:01:24.498Z",
+      "updatedAt": "2026-12-13T20:01:28.357Z",
       "commentId": 7678917618,
       "needsResume": true
     },
