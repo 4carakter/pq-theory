@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 642,
+      "head": "6b7478cc5cd3b9b8688ce3eca0ae048af0f5feb3",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5.2: a dimension-two Reed-Solomon code has four codewords at the generalized Singleton radius iff its domain has three pairs of one involution",
+      "status": "credited",
+      "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1525",
+        "problem": "pq-theory",
+        "returned_points": "125",
+        "total_award_budgets": "119850",
+        "total_awarded": "119195",
+        "total_impact_points": "4561",
+        "total_initial_points": "114634",
+        "total_note_points": "0",
+        "total_reserved_points": "655",
+        "total_returned_points": "19054",
+        "transferable": false
+      },
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-642-6b7478cc5cd3-8af188bf4a84",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-581-cb35291dcf76-49586d9f2bfb",
+            "points": "43",
+            "reason_excerpt": "The downstream proof body verifiedly applies RSIntegerSingleton.result from this record with k = 2 and L = 3 to establish the above-bound list existence in part (2) of RSListThree.result. This is substantive for the complete every-radius statement, but it is known infrastructure and replaceable by reproducing the same construction, so it does not reach band 2.",
+            "reason_hash": "0756fc771a2a311bde782cbe16d12856fa0c8f4a4d93168ee2af0d84cd4e9136"
+          }
+        ],
+        "reason": "The downstream artifact uses the credited dependency in its formal proof body, not merely by citation, to cover all radii above 3(n-2)/4 for the k = 2, L = 3 case. The use is meaningful but limited to the known above-bound half; the novel boundary criterion Inv6 and the other parts do not rely on it. Therefore allocate one modest infrastructure band and leave the remaining reserve unallocated."
+      },
+      "dependencies": [
+        "pr-581-cb35291dcf76-49586d9f2bfb"
+      ],
+      "report": "reports/pr-642-6b7478cc5cd3-8af188bf4a84.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
+      "updatedAt": "2026-12-13T19:51:15.583Z",
+      "commentId": 7677127924,
+      "needsResume": true
+    },
+    {
       "id": "pr-495-666b6a72e6a7-30cf98033555",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -103,70 +167,6 @@
       "updatedAt": "2026-12-13T19:48:03.337Z",
       "commentId": 7678706988,
       "needsResume": false
-    },
-    {
-      "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 642,
-      "head": "6b7478cc5cd3b9b8688ce3eca0ae048af0f5feb3",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5.2: a dimension-two Reed-Solomon code has four codewords at the generalized Singleton radius iff its domain has three pairs of one involution",
-      "status": "credited",
-      "points": "520",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1525",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1525",
-        "problem": "pq-theory",
-        "returned_points": "125",
-        "total_award_budgets": "119850",
-        "total_awarded": "119195",
-        "total_impact_points": "4561",
-        "total_initial_points": "114634",
-        "total_note_points": "0",
-        "total_reserved_points": "655",
-        "total_returned_points": "19054",
-        "transferable": false
-      },
-      "awardBudget": "650",
-      "initialPaid": "520",
-      "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-642-6b7478cc5cd3-8af188bf4a84",
-        "status": "provisional",
-        "budget": 130,
-        "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-581-cb35291dcf76-49586d9f2bfb",
-            "points": "43",
-            "reason_excerpt": "The downstream proof body verifiedly applies RSIntegerSingleton.result from this record with k = 2 and L = 3 to establish the above-bound list existence in part (2) of RSListThree.result. This is substantive for the complete every-radius statement, but it is known infrastructure and replaceable by reproducing the same construction, so it does not reach band 2.",
-            "reason_hash": "0756fc771a2a311bde782cbe16d12856fa0c8f4a4d93168ee2af0d84cd4e9136"
-          }
-        ],
-        "reason": "The downstream artifact uses the credited dependency in its formal proof body, not merely by citation, to cover all radii above 3(n-2)/4 for the k = 2, L = 3 case. The use is meaningful but limited to the known above-bound half; the novel boundary criterion Inv6 and the other parts do not rely on it. Therefore allocate one modest infrastructure band and leave the remaining reserve unallocated."
-      },
-      "dependencies": [
-        "pr-581-cb35291dcf76-49586d9f2bfb"
-      ],
-      "report": "reports/pr-642-6b7478cc5cd3-8af188bf4a84.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T19:47:25.276Z",
-      "commentId": 7677127924,
-      "needsResume": true
     },
     {
       "id": "pr-641-8b1c10a72f33-67100302c094",
