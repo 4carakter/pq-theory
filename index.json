@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-670-177979adcf6b-44d27cf1d264",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 670,
+      "head": "177979adcf6b212daa79b9a9989ed4fdc98a3e20",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T1: QROM strong unforgeability of duty-lifted (leaf, message) leanXMSS, leaf-binding consequence, and sharp leaf-coordinate width boundary",
+      "status": "credited",
+      "points": "960",
+      "walletTotalPoints": {
+        "impact_points": "1732",
+        "initial_points": "20816",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22548",
+        "problem": "pq-theory",
+        "returned_points": "2916",
+        "total_award_budgets": "125300",
+        "total_awarded": "124535",
+        "total_impact_points": "4760",
+        "total_initial_points": "119775",
+        "total_note_points": "0",
+        "total_reserved_points": "765",
+        "total_returned_points": "19835",
+        "transferable": false
+      },
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-670-177979adcf6b-44d27cf1d264",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "160",
+            "reason_excerpt": "The verified exact artifact supplies the adaptive chosen-leaf, chosen-message QROM strong-unforgeability theorem used to close Event E1 after oracle splitting and ancilla-based history reconstruction. Its quantitative base bound is preserved with zero signing-slot loss. This is substantive reuse of a specialized security theorem, not merely an import, citation, or routine infrastructure; replacing it would require a comparable adaptive QROM reduction. Honest completeness and upstream bridges support the same award rather than separate allocations. Band 3 is not warranted: the downstream work i",
+            "reason_hash": "e8dad954d58acc25bb535c37613dfadb7846f3a730f7adf9f579eb4a86dff897"
+          }
+        ],
+        "reason": "Award two bands, totaling 160 points from the existing 240-point reserve. The evidence supports one substantive dependency award, without artificial splitting, circular attribution, or duplicate credit. Return the remaining 80 points to the downstream contributor; the upfront payout and fixed result budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-576-7178b9053949-fe2603bb8aac"
+      ],
+      "report": "reports/pr-670-177979adcf6b-44d27cf1d264.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
+      "updatedAt": "2026-12-13T22:32:18.597Z",
+      "commentId": 7678555594,
+      "needsResume": true
+    },
+    {
       "id": "pr-600-493e70b9ba98-c7f5c48c36e9",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -85,70 +149,6 @@
       "updatedAt": "2026-12-13T22:05:26.337Z",
       "commentId": 7680957510,
       "needsResume": false
-    },
-    {
-      "id": "pr-670-177979adcf6b-44d27cf1d264",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 670,
-      "head": "177979adcf6b212daa79b9a9989ed4fdc98a3e20",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T1: QROM strong unforgeability of duty-lifted (leaf, message) leanXMSS, leaf-binding consequence, and sharp leaf-coordinate width boundary",
-      "status": "credited",
-      "points": "960",
-      "walletTotalPoints": {
-        "impact_points": "1732",
-        "initial_points": "20816",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "22548",
-        "problem": "pq-theory",
-        "returned_points": "2916",
-        "total_award_budgets": "125300",
-        "total_awarded": "124535",
-        "total_impact_points": "4760",
-        "total_initial_points": "119775",
-        "total_note_points": "0",
-        "total_reserved_points": "765",
-        "total_returned_points": "19835",
-        "transferable": false
-      },
-      "awardBudget": "1200",
-      "initialPaid": "960",
-      "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-670-177979adcf6b-44d27cf1d264",
-        "status": "provisional",
-        "budget": 240,
-        "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-576-7178b9053949-fe2603bb8aac",
-            "points": "160",
-            "reason_excerpt": "The verified exact artifact supplies the adaptive chosen-leaf, chosen-message QROM strong-unforgeability theorem used to close Event E1 after oracle splitting and ancilla-based history reconstruction. Its quantitative base bound is preserved with zero signing-slot loss. This is substantive reuse of a specialized security theorem, not merely an import, citation, or routine infrastructure; replacing it would require a comparable adaptive QROM reduction. Honest completeness and upstream bridges support the same award rather than separate allocations. Band 3 is not warranted: the downstream work i",
-            "reason_hash": "e8dad954d58acc25bb535c37613dfadb7846f3a730f7adf9f579eb4a86dff897"
-          }
-        ],
-        "reason": "Award two bands, totaling 160 points from the existing 240-point reserve. The evidence supports one substantive dependency award, without artificial splitting, circular attribution, or duplicate credit. Return the remaining 80 points to the downstream contributor; the upfront payout and fixed result budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-576-7178b9053949-fe2603bb8aac"
-      ],
-      "report": "reports/pr-670-177979adcf6b-44d27cf1d264.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T22:00:08.405Z",
-      "commentId": 7678555594,
-      "needsResume": true
     },
     {
       "id": "pr-646-87816caec5d3-38eae61dbe1d",
