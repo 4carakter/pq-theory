@@ -15,6 +15,23 @@
       "title": "T5.1: exact correlated-agreement threshold |A|+e|B| for RS(D,k) quadratic batches u + tv + t^2 w with disjoint direction supports",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "252",
+        "initial_points": "7569",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7821",
+        "problem": "pq-theory",
+        "returned_points": "1329",
+        "total_award_budgets": "126400",
+        "total_awarded": "125875",
+        "total_impact_points": "4920",
+        "total_initial_points": "120955",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20135",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-652-a3c1b022b085-e8c54099a177.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49160319236",
-      "updatedAt": "2026-12-13T23:10:04.926Z",
+      "updatedAt": "2026-12-13T23:10:09.210Z",
       "commentId": 7681316805,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-669-7ee68fc191ff-da33035108d3",
