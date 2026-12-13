@@ -15,6 +15,23 @@
       "title": "Summit T5: a sharp q-3 versus half-field gap for four agreements on two-coordinate quadratic RS pencils",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "pq-theory",
+        "returned_points": "110",
+        "total_award_budgets": "117225",
+        "total_awarded": "116700",
+        "total_impact_points": "4321",
+        "total_initial_points": "112379",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18899",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-631-39f465545361-7eb9182efaf2.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T19:19:03.508Z",
+      "updatedAt": "2026-12-13T19:19:07.539Z",
       "commentId": 7676533793,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-629-8330e1baa8e8-0395280d65e9",
