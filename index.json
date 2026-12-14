@@ -15,13 +15,30 @@
       "title": "Summit T2.5 exact overwrite-sponge collapse: rate history erased, c+1 distinct states force a full-state collision, c sharp",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "151250",
+        "total_awarded": "150725",
+        "total_impact_points": "5924",
+        "total_initial_points": "144801",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "24101",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-894-5b9222d3c430-fbfca183d809.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:02:29.984Z",
+      "updatedAt": "2026-12-14T14:02:35.101Z",
       "commentId": 7690405887,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-895-da73c1452d92-2d813cd1571d",
