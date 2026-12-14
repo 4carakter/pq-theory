@@ -15,6 +15,23 @@
       "title": "Exact radius-three lists for full-length Reed–Solomon [7,3] over F7",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2650",
+        "problem": "pq-theory",
+        "returned_points": "530",
+        "total_award_budgets": "160575",
+        "total_awarded": "160050",
+        "total_impact_points": "6176",
+        "total_initial_points": "153874",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "25714",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-962-3ba6e9a45cb9-aef7083ba4cd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267881048",
-      "updatedAt": "2026-12-14T18:47:11.606Z",
+      "updatedAt": "2026-12-14T18:47:15.998Z",
       "commentId": 7695904058,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-911-22a8645a5af2-c0c87aace9f4",
