@@ -15,6 +15,23 @@
       "title": "Summit T5.2: sharp second list size and additive rigidity at three agreements for balanced ternary RS(3k,2) words",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1500",
+        "problem": "pq-theory",
+        "returned_points": "300",
+        "total_award_budgets": "158300",
+        "total_awarded": "157775",
+        "total_impact_points": "6176",
+        "total_initial_points": "151599",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "25259",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-916-83713a46dcdf-083c6eedf96b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T17:05:03.856Z",
+      "updatedAt": "2026-12-14T17:05:08.245Z",
       "commentId": 7692723025,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-917-ee5dc4721b0a-c00cb9a60731",
