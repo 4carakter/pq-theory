@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-470-ea905f4b2eeb-c8cbf4ea15aa",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-325-599a75e1b264-5b498a318351",
+            "points": "21",
+            "reason_excerpt": "The affine_every proof applies RSAffineStep.attain to obtain the fibre-domain cardinality, close line words U + zV, and absence of a joint fit. These facts are substantively used by close_line and line_no_joint_of to construct the padded affine family. This is useful but replaceable construction infrastructure here: the tensor dependency supplies the same underlying extremal line family. The result-wrapper reference alone earns no credit.",
+            "reason_hash": "e6ff0e8b00454d17e8785d9e0c7c0b883c749071fcfcebdd00807a0d9a4692ce"
+          },
+          {
+            "band": 1,
+            "id": "pr-352-ca5fe288958e-ff60d64a720a",
+            "points": "21",
+            "reason_excerpt": "The tensor_every proof applies RSTensorStep.fattain and uses its cardinality, closeness, and no-joint-fit conclusions to pad the family and embed U and V in two tensor coordinates. This is concrete mathematical reuse, but the supplied line-family input duplicates that available from the affine dependency and is correspondingly replaceable. The result-wrapper reference alone earns no credit.",
+            "reason_hash": "66a3d819556aac7f2f50fd2a683def1e4a0c32f1fbddcdd85c2316b0dc3cc120"
+          }
+        ],
+        "reason": "Both dependencies provide actual construction inputs, not merely citations or imports. Their downstream roles substantially overlap: both branches pad the same extremal line family, with the new spanning-padding argument supplied downstream. Treating these inputs symmetrically as replaceable infrastructure avoids double-counting the shared construction or awarding discovery credit for its reuse. The evidence does not justify stronger, separately cumulative impact awards. No circular attribution is shown. Two bands allocate 42 points from the existing 65-point reserve; the remaining 23 points r"
+      },
       "dependencies": [
         "pr-325-599a75e1b264-5b498a318351",
         "pr-352-ca5fe288958e-ff60d64a720a"
       ],
       "report": "reports/pr-470-ea905f4b2eeb-c8cbf4ea15aa.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T21:06:15.639Z",
+      "updatedAt": "2026-12-14T21:06:20.788Z",
       "commentId": 7711799749,
       "needsResume": true,
       "decidedAt": "2026-12-14T21:04:24.016Z"
