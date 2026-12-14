@@ -15,13 +15,30 @@
       "title": "Summit T5: monomial centre x^10 vs RS(31,2) exact agreement spectrum {0,1,2,3,4,10}, list 3 at agreement 10, gap 5..9 (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "160425",
+        "total_awarded": "159900",
+        "total_impact_points": "6176",
+        "total_initial_points": "153724",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "25684",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-950-dd58554fb659-7617c1753591.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T18:17:59.861Z",
+      "updatedAt": "2026-12-14T18:18:05.172Z",
       "commentId": 7694986640,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-949-0653842e05e0-648c860acdbc",
