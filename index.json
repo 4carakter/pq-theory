@@ -15,6 +15,23 @@
       "title": "Summit T5 complete multiplication and exact-division lifecycle, every field: exact degree, cancellation, Schur two-product attainment, unique quotient-remainder",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3075",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3075",
+        "problem": "pq-theory",
+        "returned_points": "615",
+        "total_award_budgets": "134425",
+        "total_awarded": "133900",
+        "total_impact_points": "5393",
+        "total_initial_points": "128507",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "21267",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-715-c60ac1f9b1a6-f0957711fccc.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T02:47:36.565Z",
+      "updatedAt": "2026-12-14T02:47:40.816Z",
       "commentId": 7685504183,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-740-f2a481e36c5f-ed8072889c30",
