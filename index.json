@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reed-Solomon curves: the unique-decoding count d(t+1) stays exact past k+(d+2)t<=n while d n < (d(t+1)+1)(n-k-2t+1); radius-one 2d settled",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "960",
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-452-42030f749a27-ee73a6bd590f"
       ],
       "report": "reports/pr-901-40f60888afaa-ed9dded234cb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:51:53.800Z",
+      "updatedAt": "2026-12-14T14:51:57.850Z",
       "commentId": 7696956417,
       "needsResume": true
     },
