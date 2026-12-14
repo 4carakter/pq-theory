@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: monomial centre x^9 vs RS(37,2) exact agreement spectrum {0, 1, 2, 3, 5, 9}, list 4 at agreement 9, gaps [4, 6, 7, 8] (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-960-b91d2288234d-87b039a39a31.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T21:36:15.158Z",
+      "updatedAt": "2026-12-14T21:36:19.435Z",
       "commentId": 7695326420,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T21:36:19.435Z"
     },
     {
       "id": "pr-961-82ad1f143418-d4dd6c263087",
