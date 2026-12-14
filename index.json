@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: six-round Keccak-f[1600] trail product weight at least 74 (64 -> 74)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
       "report": "reports/pr-740-05f8bbcc8ae6-613ee39e84ff.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:09:37.911Z",
+      "updatedAt": "2026-12-14T14:09:41.767Z",
       "commentId": 7699376492,
       "needsResume": true
     },
