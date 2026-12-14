@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-812-631b21283ac4-6582c85368f7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-685-41d0082e667a-a60fd51522d1",
+            "points": "62",
+            "reason_excerpt": "Its attainment family supplies the matching lower bound d n/t used in downstream part 3, turning the new universal upper bound into an exact maximum under the stated divisibility and size hypotheses. This is substantive reuse of a mathematical construction, not routine infrastructure. The quadratic example reused in part 4 is counted within this award, not separately.",
+            "reason_hash": "02cb33886e075537a15c38bbe4e0fa6766cbe9021f8f006af0ac888b8c97846a"
+          },
+          {
+            "band": 1,
+            "id": "pr-697-55a867536468-34a3ddc93a3d",
+            "points": "31",
+            "reason_excerpt": "The downstream upper-bound proof concretely reuses its kernel-existence, determinant multiplicity and column-degree lemmas: they produce the polynomial kernel, establish close-seed vanishing multiplicities, and bound maximal-minor degrees. These are useful but replaceable determinant tools, warranting modest infrastructure impact rather than discovery credit for the downstream argument.",
+            "reason_hash": "5bea3201883ea6c70402d51e3eb40217677ed72eedf5e8d51665119f5b89cd07"
+          }
+        ],
+        "reason": "The evidence supports two bands for the matching attainment construction and one for determinant infrastructure. The definitions and joint_of_room lemma from pr-293-03f669a2f16e-7493ce9adf4e provide useful vocabulary and close the degenerate case, but do not justify displacing either stronger allocation within the global three-band ceiling. The awards cover distinct mathematical roles; no separate credit is given for citations, repeated examples, or inherited dependencies. No circular attribution or artificial splitting is demonstrated. Three bands transfer 93 points from the existing 95-point"
+      },
       "dependencies": [
         "pr-685-41d0082e667a-a60fd51522d1",
         "pr-697-55a867536468-34a3ddc93a3d",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-812-631b21283ac4-6582c85368f7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T08:49:00.618Z",
+      "updatedAt": "2026-12-14T08:49:05.040Z",
       "commentId": 7690532926,
       "needsResume": true
     },
