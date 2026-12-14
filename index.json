@@ -15,6 +15,23 @@
       "title": "Summit T1.1: Coupled double- and triple-collision bounds in the compressed QROM",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "29912",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "30229",
+        "problem": "pq-theory",
+        "returned_points": "5692",
+        "total_award_budgets": "147550",
+        "total_awarded": "147025",
+        "total_impact_points": "5841",
+        "total_initial_points": "141184",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23444",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-737-198ab1e54382-9299d3fc1abe.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T11:03:58.856Z",
+      "updatedAt": "2026-12-14T11:04:03.923Z",
       "commentId": 7694178757,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-853-182aca4b4b0f-76ed727ef78d",
