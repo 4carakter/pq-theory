@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Unique-decoding boundary k + 2e = n for lines at every length: n - r close seeds (r = n mod (e+1) < e), n - e + 1 at r = e, and exactly n at radius one",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-358-08c96a3dae9e-ffbad0c6ea98"
+      ],
       "report": "reports/pr-918-75e5893a14a5-f551ea566173.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T17:06:47.419Z",
+      "updatedAt": "2026-12-14T17:06:52.167Z",
       "commentId": 7692924312,
       "needsResume": true
     },
