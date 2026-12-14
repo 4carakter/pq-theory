@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-862-5b50b7f68367-7e4a3690936d",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 862,
+      "head": "5b50b7f68367dcf5776ffc8443084fa4dd0e075e",
+      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2.4: every four-state Keccak-f[1600] differential trail has weight at least 42 (up from 41): four affected slices outside the theta kernel",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "206",
+        "initial_points": "2501",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2707",
+        "problem": "pq-theory",
+        "returned_points": "101",
+        "total_award_budgets": "145575",
+        "total_awarded": "145005",
+        "total_impact_points": "5826",
+        "total_initial_points": "139179",
+        "total_note_points": "0",
+        "total_reserved_points": "570",
+        "total_returned_points": "23019",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-862-5b50b7f68367-7e4a3690936d",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "15",
+            "reason_excerpt": "The downstream proof substantively calls this artifact's light-triple machinery: after42 uses light and left_junction to establish weight at least 42 after a triple of weight at most 36, and triple uses tripleLB through stepLane. These provide useful formal infrastructure for an actual case of the four-state proof. However, the selected six-state theorem's occurrence in (And.intro ... four42).2 is mathematically dispensable and earns no credit. The bounded earlier-record evidence does not establish unusually strong or independently novel impact for these helpers, so a modest infrastructure awa",
+            "reason_hash": "166d34898442fe5a19c4bb4915c54e2a3c7cd96373c1b578ad1198358b9f7d92"
+          }
+        ],
+        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The remaining 30 points return to the downstream contributor; the upfront payout is unchanged. Credit is for demonstrated helper reuse, not the artificial theorem wrapper, imports, citations, or inherited results counted separately. The downstream's new propagation argument remains its own contribution, and no circular or recursive attribution is awarded."
+      },
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
+      "report": "reports/pr-862-5b50b7f68367-7e4a3690936d.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
+      "updatedAt": "2026-12-14T09:24:36.604Z",
+      "commentId": 7687961726,
+      "needsResume": true
+    },
+    {
       "id": "pr-863-20be5c0d5925-3bea04ef1ea4",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -62,70 +126,6 @@
       "updatedAt": "2026-12-14T09:22:23.176Z",
       "commentId": 7687892070,
       "needsResume": false
-    },
-    {
-      "id": "pr-862-5b50b7f68367-7e4a3690936d",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 862,
-      "head": "5b50b7f68367dcf5776ffc8443084fa4dd0e075e",
-      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2.4: every four-state Keccak-f[1600] differential trail has weight at least 42 (up from 41): four affected slices outside the theta kernel",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "206",
-        "initial_points": "2501",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2707",
-        "problem": "pq-theory",
-        "returned_points": "101",
-        "total_award_budgets": "145575",
-        "total_awarded": "145005",
-        "total_impact_points": "5826",
-        "total_initial_points": "139179",
-        "total_note_points": "0",
-        "total_reserved_points": "570",
-        "total_returned_points": "23019",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-862-5b50b7f68367-7e4a3690936d",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
-            "points": "15",
-            "reason_excerpt": "The downstream proof substantively calls this artifact's light-triple machinery: after42 uses light and left_junction to establish weight at least 42 after a triple of weight at most 36, and triple uses tripleLB through stepLane. These provide useful formal infrastructure for an actual case of the four-state proof. However, the selected six-state theorem's occurrence in (And.intro ... four42).2 is mathematically dispensable and earns no credit. The bounded earlier-record evidence does not establish unusually strong or independently novel impact for these helpers, so a modest infrastructure awa",
-            "reason_hash": "166d34898442fe5a19c4bb4915c54e2a3c7cd96373c1b578ad1198358b9f7d92"
-          }
-        ],
-        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The remaining 30 points return to the downstream contributor; the upfront payout is unchanged. Credit is for demonstrated helper reuse, not the artificial theorem wrapper, imports, citations, or inherited results counted separately. The downstream's new propagation argument remains its own contribution, and no circular or recursive attribution is awarded."
-      },
-      "dependencies": [
-        "pr-493-7821c862bc7b-8b0e4b393e76"
-      ],
-      "report": "reports/pr-862-5b50b7f68367-7e4a3690936d.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T09:20:40.686Z",
-      "commentId": 7687961726,
-      "needsResume": true
     },
     {
       "id": "pr-793-7d23e926183c-3a6d45c53b51",
