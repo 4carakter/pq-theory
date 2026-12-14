@@ -20,13 +20,30 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-901-40f60888afaa-ed9dded234cb",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-452-42030f749a27-ee73a6bd590f",
+            "points": "160",
+            "reason_excerpt": "The credited theorem supplies the nontrivial radius-one upper bound max(2d, q n + rho). Downstream part 4 uses that bound under q n + rho <= 2d to obtain the upper bound 2d, then combines it with the downstream attainment construction to establish exactness for redundancy at least three. This is substantive reuse of a specialized mathematical result, not merely an import, citation, or routine infrastructure. Its contribution is the upper-bound half, not the new attainment construction; neither that construction nor the other downstream exact-count results receive duplicate credit here.",
+            "reason_hash": "15be5ffe1b7272c9dc96cb53856ac2a578577708dbac7cc1215a1b98f9fed336"
+          }
+        ],
+        "reason": "Award two bands, totaling 160 points from the existing 240-point reserve. The bounded dependency excerpt states the precise upper bound used, and the downstream evidence identifies its role in the settled exactness result; proof-body use is independently verified. Replacing this input would require another mathematical upper-bound argument, rather than routine infrastructure substitution. The evidence supports substantive reuse but not unusually strong impact warranting band3: its demonstrated role is confined to the radius-one component. No artificial split or circular attribution is evidence"
+      },
       "dependencies": [
         "pr-452-42030f749a27-ee73a6bd590f"
       ],
       "report": "reports/pr-901-40f60888afaa-ed9dded234cb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:53:17.921Z",
+      "updatedAt": "2026-12-14T14:53:21.880Z",
       "commentId": 7696956417,
       "needsResume": true
     },
