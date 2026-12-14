@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: spanning padding lemma, affine and tensor exact close-seed counts at every length n = mt + s",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-325-599a75e1b264-5b498a318351",
+        "pr-352-ca5fe288958e-ff60d64a720a"
+      ],
       "report": "reports/pr-470-ea905f4b2eeb-c8cbf4ea15aa.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T20:56:22.559Z",
+      "updatedAt": "2026-12-14T20:56:26.765Z",
       "commentId": 7711799749,
       "needsResume": true
     },
