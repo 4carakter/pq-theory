@@ -15,13 +15,30 @@
       "title": "Summit T5.2/T5.4: quintic centre x^5 vs RS(q,5) exact agreement-5 list q.choose 5 below Johnson",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "136825",
+        "total_awarded": "136120",
+        "total_impact_points": "5414",
+        "total_initial_points": "130706",
+        "total_note_points": "0",
+        "total_reserved_points": "705",
+        "total_returned_points": "21546",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-756-28049e3c8120-fee3034a6be6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T03:39:48.394Z",
+      "updatedAt": "2026-12-14T03:39:53.086Z",
       "commentId": 7684956243,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-750-25ee114af6a6-a06064be03c8",
