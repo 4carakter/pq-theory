@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-966-1cd40741f0eb-0392f26131dd",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "The proof-body use of PR #493 was independently verified, and it is substantive. The six-state bound 74 and its closure supply the light-triple junction (light with NK.closed, left_junction, tripleLB) that closes the light-triple branches of the five-state 52 bound. They also supply the 3k law engine that the 3k+1 and 3k+2 induction relies on. minRows and wWindow give win22, and PR #92 and PR #140 lemmas come in through the closure and serve every other case. This is more than a citation or routine import, and it is not a trivially replaceable lemma. Band 2 rather than band 3 because the downs",
+            "reason_hash": "b362870b2ce0fa5a66710743675f76e2ae5c344489e966eb3307ad42aa08bf61"
+          }
+        ],
+        "reason": "Only one eligible dependency exists. It is essentially used in the proof body and is not replaceable by a simple citation. One band (31 points) of the three-band ceiling is spent, and the remaining reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-966-1cd40741f0eb-0392f26131dd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T22:04:07.076Z",
+      "updatedAt": "2026-12-14T22:04:11.589Z",
       "commentId": 7695667557,
       "needsResume": true,
       "decidedAt": "2026-12-14T22:01:40.992Z"
