@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: Exact 2-step Circle-FRI quartet folding, sharp bilinear threshold |A|,|B| > |Q| - s + 1, and universal tightness",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-653-b2dc5f492542-58679fdfc381.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49389079836",
-      "updatedAt": "2026-12-14T23:51:49.979Z",
+      "updatedAt": "2026-12-14T23:51:54.712Z",
       "commentId": 7717338291,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T23:51:54.712Z"
     },
     {
       "id": "pr-807-31081011145f-fcd4099f17b2",
