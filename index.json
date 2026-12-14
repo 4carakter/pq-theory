@@ -20,14 +20,38 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-692-b8fb94963897-1ed6415a1f67",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
+            "points": "10",
+            "reason_excerpt": "Concrete reuse extends beyond definitions: its four-line boundary equivalence supplies downstream item (5), its involution constructions for roots-of-unity cosets and arithmetic progressions supply items (6) and (7), and its finite-field bound supplies item (8). This saves meaningful formal infrastructure. However, these are transferred consequences, item (8) is acknowledged duplication, and the core three-polynomial criterion is proved separately. The evidence supports modest infrastructure impact, not a higher award based on discovery or the number of corollaries.",
+            "reason_hash": "e1c8d4b5f0074a7ed1d3468af473acc9a3e6153dc3f088eebe1b3ac94ed71c55"
+          },
+          {
+            "band": 1,
+            "id": "pr-581-cb35291dcf76-49586d9f2bfb",
+            "points": "10",
+            "reason_excerpt": "Its above-Singleton existence theorem is specialized to dimension three and list size two, with its codeword-count result covering the larger-radius case. This supplies the above-bound direction of downstream item (3), genuinely completing the every-radius classification. It is useful but replaceable known infrastructure; the boundary criterion and below-bound argument do not depend on it. No additional credit is assigned for its indirect use through the other dependency.",
+            "reason_hash": "ee575b3a39e0e4bb602a4fe16060be4cd0052e3dd816869c373a0ab4428e567a"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point reserve. Verified proof-body use is supported by specific mathematical applications, but neither dependency warrants more than modest infrastructure credit here. The evidence does not establish unusually strong impact or justify counting transferred and duplicated consequences as separate discoveries. No circular attribution is used. The remaining 10 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-642-6b7478cc5cd3-8af188bf4a84",
         "pr-581-cb35291dcf76-49586d9f2bfb"
       ],
       "report": "reports/pr-692-b8fb94963897-1ed6415a1f67.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T02:14:42.488Z",
+      "updatedAt": "2026-12-14T02:14:46.690Z",
       "commentId": 7684292408,
       "needsResume": true
     },
