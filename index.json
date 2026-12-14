@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-744-ddea7da2e762-bac3874d110f",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-642-6b7478cc5cd3-8af188bf4a84",
+            "points": "21",
+            "reason_excerpt": "The proof body of RSSidonBound.result applies RSListThree.result of #642 directly. Items 1, 2 and 3 of #642 turn Inv6 D, which the field-size bound forces in a small field, into the list statements of items (3) and (4). The definitions HasList, HasAvgList, Rel and Inv6 are also reused unchanged in the statement and in the Sidon-form lemmas (cross_of_rel, inv6_of_cross). This is real, verified use and gives the downstream result its Reed-Solomon list meaning. It is still downstream bridging infrastructure: the new content of #744 (the Sidon form, the (n-2)(n-5) bound and the weak-Sidon counting",
+            "reason_hash": "891c00e3741214ff325e514da45a2ddbf73cb946377118fabb3ee385270cc507"
+          }
+        ],
+        "reason": "Only #642 is eligible. Its use in the proof body is verified and goes beyond a citation, since it supplies the definitions and the Inv6-to-list equivalences. But the downstream's central mathematical contribution is independent of it, so only modest infrastructure credit (band 1) is justified. The result is one band of the three-band ceiling. The remaining reserve is not spent and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-642-6b7478cc5cd3-8af188bf4a84"
       ],
       "report": "reports/pr-744-ddea7da2e762-bac3874d110f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T03:04:23.151Z",
+      "updatedAt": "2026-12-14T03:04:27.087Z",
       "commentId": 7685468122,
       "needsResume": true
     },
