@@ -15,6 +15,23 @@
       "title": "Gilbert bound exact finite q-ary form: maximal greedy code covers q^n, ball volume sum C(n,i)(q-1)^i",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "pq-theory",
+        "returned_points": "65",
+        "total_award_budgets": "141975",
+        "total_awarded": "141450",
+        "total_impact_points": "5640",
+        "total_initial_points": "135810",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "22530",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-811-a0a35aa9de6a-9abe1f2b05c9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T07:07:31.384Z",
+      "updatedAt": "2026-12-14T07:07:36.147Z",
       "commentId": 7686957946,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-818-e4e2691d9158-efbe726889e2",
