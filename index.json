@@ -15,13 +15,30 @@
       "title": "Summit T2: exact Keccak theta Hamming branch frontier, branch 4 with fan-out gap to 10 off the kernel",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1725",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1725",
+        "problem": "pq-theory",
+        "returned_points": "345",
+        "total_award_budgets": "139325",
+        "total_awarded": "138800",
+        "total_impact_points": "5554",
+        "total_initial_points": "133246",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "22086",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-786-5f6e24b7f033-3d10f86f99d8.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49193223466",
-      "updatedAt": "2026-12-14T05:45:35.516Z",
+      "updatedAt": "2026-12-14T05:45:40.580Z",
       "commentId": 7687222555,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-800-ea3752aae955-4dd8c2caaf6e",
