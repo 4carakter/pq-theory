@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4: Keccak-f[1600] differential trails of 3k+1 states weigh at least 37k+6 and of 3k+2 states at least 37k+14 (k >= 2); seven states 80, eight 88",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "120",
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-766-9ffa0cee5f22-962c3e08c209.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T04:16:13.679Z",
+      "updatedAt": "2026-12-14T04:16:17.266Z",
       "commentId": 7685526144,
       "needsResume": true
     },
