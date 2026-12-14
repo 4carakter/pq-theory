@@ -15,13 +15,30 @@
       "title": "Summit T1.3: Quantum second-preimage bound with exact target occupancy",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "28787",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "29104",
+        "problem": "pq-theory",
+        "returned_points": "5467",
+        "total_award_budgets": "141650",
+        "total_awarded": "141125",
+        "total_impact_points": "5640",
+        "total_initial_points": "135485",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "22465",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-789-9c2270f3cffa-7cf4b23914b6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49193223466",
-      "updatedAt": "2026-12-14T06:41:09.623Z",
+      "updatedAt": "2026-12-14T06:41:14.650Z",
       "commentId": 7686977187,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-778-7796ed66bd5a-357e9d8be8c5",
