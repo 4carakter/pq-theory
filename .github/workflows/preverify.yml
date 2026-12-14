@@ -71,14 +71,26 @@ jobs:
       cancel-in-progress: false
       queue: max
     runs-on: ubuntu-24.04
-    timeout-minutes: 55
+    timeout-minutes: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_run') && 65 || 55 }}
     defaults:
       run:
         working-directory: protocol
     env:
       OPEN_MATH_PROBLEM_DIR: ${{ github.workspace }}/problem
       OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
+      OPEN_INTAKE_STATIC: ${{ vars.OPEN_INTAKE_STATIC || '' }}
+      OPEN_INTAKE_TARGET: ${{ vars.OPEN_INTAKE_TARGET || '' }}
+      OPEN_INTAKE_TRIVIAL: ${{ vars.OPEN_INTAKE_TRIVIAL || '' }}
+      OPEN_INTAKE_DUPLICATE: ${{ vars.OPEN_INTAKE_DUPLICATE || '' }}
+      OPEN_INTAKE_COOLDOWN: ${{ vars.OPEN_INTAKE_COOLDOWN || '' }}
+      OPEN_INTAKE_TRIVIAL_THRESHOLD: ${{ vars.OPEN_INTAKE_TRIVIAL_THRESHOLD || '' }}
+      OPEN_INTAKE_PROBE_SECONDS: ${{ vars.OPEN_INTAKE_PROBE_SECONDS || '' }}
+      OPEN_INTAKE_SINCE: ${{ vars.OPEN_INTAKE_SINCE || '' }}
     steps:
+      - name: Start sweep clock
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_run'
+        working-directory: .
+        run: echo "PREVERIFY_SWEEP_STARTED_AT=$(date +%s)" >> "$GITHUB_ENV"
       - name: Read this exact reviewed problem configuration
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -89,7 +101,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 05a99f553d7919ce0cb8f4b60ce76d6614269d97
+          ref: 89ed695652b57cce6ca75521db8d4b38dbdc7e40
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -115,14 +127,9 @@ jobs:
           name: open-preverify-started-${{ steps.prepare.outputs.id }}
           path: /tmp/open-preverify-started/started.json
           retention-days: 1
-      - name: Free runner disk space
-        if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-          df -h /
       - name: Build or pull pinned isolated Lean image
         if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
-        run: bash github/build-full-lean-v7.sh
+        run: bash github/hosted-build-full-lean-v7.sh
         env:
           FULL_LEAN_V7_IMAGE: ${{ vars.FULL_LEAN_V7_IMAGE || '' }}
       - name: Run isolated pre-verification
@@ -134,6 +141,7 @@ jobs:
           VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
           PREVERIFY_OUT_DIR: /tmp/open-preverify-out
       - name: Upload signed pre-verification artifact
+        id: upload
         if: steps.prepare.outputs.ready == 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -141,3 +149,132 @@ jobs:
           path: /tmp/open-preverify-out/preverify.json
           if-no-files-found: ignore
           retention-days: 5
+      - name: Clear sweep files 1
+        if: always() && steps.prepare.outcome != 'skipped' && (github.event_name == 'schedule' || github.event_name == 'workflow_run')
+        run: rm -f -- /tmp/open-preverify-plan.json /tmp/open-preverify-started/started.json /tmp/open-preverify-out/preverify.json
+      - name: Recheck the next funded sweep claim (2/4)
+        id: prepare2
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_run') && steps.prepare.outputs.sweep == 'true' && steps.prepare.outputs.next != '' && steps.upload.outputs.artifact-id != ''
+        run: node github/open-preverify.mjs --prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          PREVERIFY_SWEEP_SLOT: ${{ strategy.job-index }}
+          PREVERIFY_SWEEP_SLOTS: ${{ strategy.job-total }}
+          PREVERIFY_WARM_ROUND: '2'
+          PREVERIFY_WARM_NEXT: ${{ steps.prepare.outputs.next }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-2/plan.json
+          PREVERIFY_STARTED_FILE: /tmp/open-preverify-2/started.json
+      - name: Mark sweep claim 2
+        if: steps.prepare2.outputs.ready == 'true' && steps.prepare2.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-started-${{ steps.prepare2.outputs.id }}
+          path: /tmp/open-preverify-2/started.json
+          if-no-files-found: error
+          retention-days: 1
+      - name: Run isolated pre-verification (2/4)
+        if: steps.prepare2.outputs.ready == 'true' && steps.prepare2.outputs.sweep == 'true'
+        run: node github/open-preverify.mjs --verify
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-2/plan.json
+          PREVERIFY_OUT_DIR: /tmp/open-preverify-2
+      - name: Upload signed pre-verification artifact (2/4)
+        id: upload2
+        if: steps.prepare2.outputs.ready == 'true' && steps.prepare2.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-${{ steps.prepare2.outputs.id }}
+          path: /tmp/open-preverify-2/preverify.json
+          if-no-files-found: ignore
+          retention-days: 5
+      - name: Clear sweep files 2
+        if: always() && steps.prepare2.outcome != 'skipped' && (github.event_name == 'schedule' || github.event_name == 'workflow_run')
+        run: rm -f -- /tmp/open-preverify-2/plan.json /tmp/open-preverify-2/started.json /tmp/open-preverify-2/preverify.json
+      - name: Recheck the next funded sweep claim (3/4)
+        id: prepare3
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_run') && steps.prepare2.outputs.sweep == 'true' && steps.prepare2.outputs.next != '' && steps.upload2.outputs.artifact-id != ''
+        run: node github/open-preverify.mjs --prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          PREVERIFY_SWEEP_SLOT: ${{ strategy.job-index }}
+          PREVERIFY_SWEEP_SLOTS: ${{ strategy.job-total }}
+          PREVERIFY_WARM_ROUND: '3'
+          PREVERIFY_WARM_NEXT: ${{ steps.prepare2.outputs.next }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-3/plan.json
+          PREVERIFY_STARTED_FILE: /tmp/open-preverify-3/started.json
+      - name: Mark sweep claim 3
+        if: steps.prepare3.outputs.ready == 'true' && steps.prepare3.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-started-${{ steps.prepare3.outputs.id }}
+          path: /tmp/open-preverify-3/started.json
+          if-no-files-found: error
+          retention-days: 1
+      - name: Run isolated pre-verification (3/4)
+        if: steps.prepare3.outputs.ready == 'true' && steps.prepare3.outputs.sweep == 'true'
+        run: node github/open-preverify.mjs --verify
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-3/plan.json
+          PREVERIFY_OUT_DIR: /tmp/open-preverify-3
+      - name: Upload signed pre-verification artifact (3/4)
+        id: upload3
+        if: steps.prepare3.outputs.ready == 'true' && steps.prepare3.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-${{ steps.prepare3.outputs.id }}
+          path: /tmp/open-preverify-3/preverify.json
+          if-no-files-found: ignore
+          retention-days: 5
+      - name: Clear sweep files 3
+        if: always() && steps.prepare3.outcome != 'skipped' && (github.event_name == 'schedule' || github.event_name == 'workflow_run')
+        run: rm -f -- /tmp/open-preverify-3/plan.json /tmp/open-preverify-3/started.json /tmp/open-preverify-3/preverify.json
+      - name: Recheck the next funded sweep claim (4/4)
+        id: prepare4
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_run') && steps.prepare3.outputs.sweep == 'true' && steps.prepare3.outputs.next != '' && steps.upload3.outputs.artifact-id != ''
+        run: node github/open-preverify.mjs --prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          PREVERIFY_SWEEP_SLOT: ${{ strategy.job-index }}
+          PREVERIFY_SWEEP_SLOTS: ${{ strategy.job-total }}
+          PREVERIFY_WARM_ROUND: '4'
+          PREVERIFY_WARM_NEXT: ${{ steps.prepare3.outputs.next }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-4/plan.json
+          PREVERIFY_STARTED_FILE: /tmp/open-preverify-4/started.json
+      - name: Mark sweep claim 4
+        if: steps.prepare4.outputs.ready == 'true' && steps.prepare4.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-started-${{ steps.prepare4.outputs.id }}
+          path: /tmp/open-preverify-4/started.json
+          if-no-files-found: error
+          retention-days: 1
+      - name: Run isolated pre-verification (4/4)
+        if: steps.prepare4.outputs.ready == 'true' && steps.prepare4.outputs.sweep == 'true'
+        run: node github/open-preverify.mjs --verify
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
+          PREVERIFY_PLAN_FILE: /tmp/open-preverify-4/plan.json
+          PREVERIFY_OUT_DIR: /tmp/open-preverify-4
+      - name: Upload signed pre-verification artifact (4/4)
+        id: upload4
+        if: steps.prepare4.outputs.ready == 'true' && steps.prepare4.outputs.sweep == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-${{ steps.prepare4.outputs.id }}
+          path: /tmp/open-preverify-4/preverify.json
+          if-no-files-found: ignore
+          retention-days: 5
+      - name: Clear sweep files 4
+        if: always() && steps.prepare4.outcome != 'skipped' && (github.event_name == 'schedule' || github.event_name == 'workflow_run')
+        run: rm -f -- /tmp/open-preverify-4/plan.json /tmp/open-preverify-4/started.json /tmp/open-preverify-4/preverify.json

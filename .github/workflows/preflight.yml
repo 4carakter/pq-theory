@@ -46,6 +46,14 @@ jobs:
     env:
       OPEN_MATH_PROBLEM_DIR: ${{ github.workspace }}/problem
       OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
+      OPEN_INTAKE_STATIC: ${{ vars.OPEN_INTAKE_STATIC || '' }}
+      OPEN_INTAKE_TARGET: ${{ vars.OPEN_INTAKE_TARGET || '' }}
+      OPEN_INTAKE_TRIVIAL: ${{ vars.OPEN_INTAKE_TRIVIAL || '' }}
+      OPEN_INTAKE_DUPLICATE: ${{ vars.OPEN_INTAKE_DUPLICATE || '' }}
+      OPEN_INTAKE_COOLDOWN: ${{ vars.OPEN_INTAKE_COOLDOWN || '' }}
+      OPEN_INTAKE_TRIVIAL_THRESHOLD: ${{ vars.OPEN_INTAKE_TRIVIAL_THRESHOLD || '' }}
+      OPEN_INTAKE_PROBE_SECONDS: ${{ vars.OPEN_INTAKE_PROBE_SECONDS || '' }}
+      OPEN_INTAKE_SINCE: ${{ vars.OPEN_INTAKE_SINCE || '' }}
     steps:
       - name: Read this exact reviewed problem configuration
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -57,7 +65,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 05a99f553d7919ce0cb8f4b60ce76d6614269d97
+          ref: 89ed695652b57cce6ca75521db8d4b38dbdc7e40
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
