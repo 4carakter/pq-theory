@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-899-e671acf5a6ef-db32a0c3fc36",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse is demonstrated by after42 calling light and left_junction, then light42 applying that result with NK.closed to force the fourth state's weight to at least 42 when the first triple weighs at most 36. Together with tripleLB's lower bound of 32, this closes an actual branch of five51. This specialized junction argument goes beyond routine infrastructure. No additional credit is given for the six-state theorem's mathematically dispensable appearance in (And.intro ... five51).2 or for inherited dependencies.",
+            "reason_hash": "f78cb2a67f737613849339f538d87b2e4831eadeb9aa3daa3a19e0ff32f85d66"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The specialized light-triple machinery has meaningful demonstrated use, but the new k38 argument relies on separately sourced mathematics, and the evidence does not establish unusually strong impact warranting band3. Count the reused junction machinery once, without separate awards for its helpers or dependency closure. No circular attribution is demonstrated. This is formalization impact, not discovery credit for known Keccak bounds. The remaining 15 reserve points return to the downstream contributor; the upfront payout "
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-899-e671acf5a6ef-db32a0c3fc36.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:47:16.525Z",
+      "updatedAt": "2026-12-14T14:47:21.041Z",
       "commentId": 7693129992,
       "needsResume": true
     },
