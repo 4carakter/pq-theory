@@ -20,7 +20,31 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-685-41d0082e667a-a60fd51522d1",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-641-8b1c10a72f33-67100302c094",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse of the core-attainment construction, not merely its citation. In curve_every_length, result.1 is applied to P = X^e on full fibres with an added core, producing the line's no-joint-fit property and M close seeds. The downstream composition then lifts these to dM curve seeds. This supplies the mathematical family underlying the general attainment result; replacing it would require another construction with those properties. The downstream substitution and fibre-lifting arguments remain separately attributable.",
+            "reason_hash": "8bdb27b1ff28bfec65ae562b56e1496b58431f686040b5208564cb19ec42acf3"
+          },
+          {
+            "band": 1,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "10",
+            "reason_excerpt": "Useful, replaceable infrastructure beyond shared definitions: curve_every_length invokes fibres with parameters d*e and M+2 to obtain a prime field and full power fibres. Those fibres support both the domain construction and the d-fold seed lift. This merits modest infrastructure impact, not discovery credit for the earlier one-step theorem, whose explicit uses-wrapper reference contributes no additional mathematical content.",
+            "reason_hash": "c9bec2d40c500d8afd1ba42dcbb456fc8e1e2b8f8030e2bb42a0b6a65497497d"
+          }
+        ],
+        "reason": "Allocate three bands total: 20 points to the core construction and 10 points to the power-fibre infrastructure, entirely from the existing 30-point reserve. The upfront payout and fixed downstream budget remain unchanged, with no recursive propagation. The line/curve dictionary and padding from pr-460 are genuinely used, but are comparatively replaceable infrastructure; no additional band is allocated under the global ceiling, and no separate credit is given for its selected theorem's wrapper reference or inherited padding provenance. Pr-599 appears only as an ignored argument to uses and as a"
+      },
       "dependencies": [
         "pr-641-8b1c10a72f33-67100302c094",
         "pr-460-3457a9b5492d-411b5c4a477d",
@@ -29,7 +53,7 @@
       ],
       "report": "reports/pr-685-41d0082e667a-a60fd51522d1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:31:06.060Z",
+      "updatedAt": "2026-12-14T00:31:10.165Z",
       "commentId": 7681405988,
       "needsResume": true
     },
