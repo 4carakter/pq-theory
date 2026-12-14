@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-766-9ffa0cee5f22-962c3e08c209",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse is demonstrated beyond the final theorem's redundant wrapper: sixState applies the earlier six-state weight-74 theorem to witnessed transitions, and law uses it both as its k = 2 base case and as the six-state block in its induction. That law supplies prefix bounds in both downstream residue-law proofs. The reused statement matches the explicit weight, nonzero-input condition and independent transition witnesses. Replacing this specialized bound would require a comparable mathematical proof, not a routine library substitution. This supports substantive formalization impact, n",
+            "reason_hash": "c68bb36224274d1077c64ce3d470b39df66ee114e6c0408bc8e6a7eff7c76919"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point reserve. The demonstrated six-state block reuse is meaningful independently of citations, imports, the redundant final wrapper or account identity. No separate award is made for inherited infrastructure, restated intermediate results or multiple uses of the same dependency. The evidence does not establish unusually strong impact warranting band3, and stronger published bounds preclude treating this as discovery credit. No circular attribution or artificial subdivision is needed to support this single award. The remaining 10 reserve"
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-766-9ffa0cee5f22-962c3e08c209.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T04:17:28.848Z",
+      "updatedAt": "2026-12-14T04:17:33.020Z",
       "commentId": 7685526144,
       "needsResume": true
     },
