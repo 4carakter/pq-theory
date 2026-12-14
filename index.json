@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-684-f3896e2d5e28-201c2919a2c3",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 684,
+      "head": "f3896e2d5e284d1c4f08086793fd4aff2f953747",
+      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2.4: every four-round Keccak-f[1600] differential trail has weight at least 41 (up from 40), with 74m+41 for 6m+4 states and 74m+4 for 6m+1 states",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "2158",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2282",
+        "problem": "pq-theory",
+        "returned_points": "58",
+        "total_award_budgets": "129850",
+        "total_awarded": "129230",
+        "total_impact_points": "5188",
+        "total_initial_points": "124042",
+        "total_note_points": "0",
+        "total_reserved_points": "620",
+        "total_returned_points": "20462",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-684-f3896e2d5e28-201c2919a2c3",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the light-triple classification and left-junction lemma force the next state's weight to be at least 42 when the preceding triple weighs at most 36, supplying a decisive branch of the four-state bound 41. Separately, the credited record's bounded claim that six witnessed trail states have total weight at least 74 is applied through sixState and peel to establish both indexed laws. These specialized inputs would require substantial replacement arguments, not merely different imports. This is one award for the combined reuse, not separate awards f",
+            "reason_hash": "54b2ecb04a42eb13e6b089e2a5ac173e48d4fb2a15f892579ef1602b551e213b"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return 33 points to the downstream contributor. The demonstrated classification reuse and six-state block applications justify band2, but the evidence does not establish unusually strong impact warranting band3. The unused conjunction wrapper is not a basis for credit. No additional allocation is made for transitive foundations, overlapping restatements, citations, or routine concatenation. There is no demonstrated circular attribution or artificial splitting of the credited dependency. The upfront payout and fixed total b"
+      },
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
+      "report": "reports/pr-684-f3896e2d5e28-201c2919a2c3.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
+      "updatedAt": "2026-12-14T00:31:24.821Z",
+      "commentId": 7679652101,
+      "needsResume": true
+    },
+    {
       "id": "pr-685-41d0082e667a-a60fd51522d1",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -94,70 +158,6 @@
       "updatedAt": "2026-12-14T00:29:02.525Z",
       "commentId": 7680445278,
       "needsResume": false
-    },
-    {
-      "id": "pr-684-f3896e2d5e28-201c2919a2c3",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 684,
-      "head": "f3896e2d5e284d1c4f08086793fd4aff2f953747",
-      "wallet": "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "934383628b4d77798160b596b89bccec53f0c337",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2.4: every four-round Keccak-f[1600] differential trail has weight at least 41 (up from 40), with 74m+41 for 6m+4 states and 74m+4 for 6m+1 states",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "124",
-        "initial_points": "2158",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2282",
-        "problem": "pq-theory",
-        "returned_points": "58",
-        "total_award_budgets": "129850",
-        "total_awarded": "129230",
-        "total_impact_points": "5188",
-        "total_initial_points": "124042",
-        "total_note_points": "0",
-        "total_reserved_points": "620",
-        "total_returned_points": "20462",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-684-f3896e2d5e28-201c2919a2c3",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the light-triple classification and left-junction lemma force the next state's weight to be at least 42 when the preceding triple weighs at most 36, supplying a decisive branch of the four-state bound 41. Separately, the credited record's bounded claim that six witnessed trail states have total weight at least 74 is applied through sixState and peel to establish both indexed laws. These specialized inputs would require substantial replacement arguments, not merely different imports. This is one award for the combined reuse, not separate awards f",
-            "reason_hash": "54b2ecb04a42eb13e6b089e2a5ac173e48d4fb2a15f892579ef1602b551e213b"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return 33 points to the downstream contributor. The demonstrated classification reuse and six-state block applications justify band2, but the evidence does not establish unusually strong impact warranting band3. The unused conjunction wrapper is not a basis for credit. No additional allocation is made for transitive foundations, overlapping restatements, citations, or routine concatenation. There is no demonstrated circular attribution or artificial splitting of the credited dependency. The upfront payout and fixed total b"
-      },
-      "dependencies": [
-        "pr-493-7821c862bc7b-8b0e4b393e76"
-      ],
-      "report": "reports/pr-684-f3896e2d5e28-201c2919a2c3.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:27:16.819Z",
-      "commentId": 7679652101,
-      "needsResume": true
     },
     {
       "id": "pr-649-8c8e7dd8a4b2-677d632ff491",
