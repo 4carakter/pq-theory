@@ -15,6 +15,23 @@
       "title": "T5.4: on full-length RS(F_q,k) the line (x^(k+1), x^k) has all q seeds bad at agreement k+1 with no correlated agreement; char-2 dichotomy at k=q-3",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "252",
+        "initial_points": "7794",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8046",
+        "problem": "pq-theory",
+        "returned_points": "1374",
+        "total_award_budgets": "133075",
+        "total_awarded": "132550",
+        "total_impact_points": "5393",
+        "total_initial_points": "127157",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20997",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-722-d5ddd236d81c-5c084b5169fe.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T02:30:54.649Z",
+      "updatedAt": "2026-12-14T02:30:58.281Z",
       "commentId": 7683615256,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-623-9bcec421c501-7e9b21f1ac5b",
