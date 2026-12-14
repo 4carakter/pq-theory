@@ -15,6 +15,23 @@
       "title": "Quartic centre vs RS(q,2): exact agreement spectrum in characteristics two and three",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "pq-theory",
+        "returned_points": "95",
+        "total_award_budgets": "145350",
+        "total_awarded": "144825",
+        "total_impact_points": "5826",
+        "total_initial_points": "138999",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23019",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-852-48069b5aaeeb-eede2a1e8070.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T09:11:17.401Z",
+      "updatedAt": "2026-12-14T09:11:21.586Z",
       "commentId": 7687797332,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-862-5b50b7f68367-7e4a3690936d",
