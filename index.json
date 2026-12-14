@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-926-f27d1514ed23-5d250454f543",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-723-23b65d465dc5-22f953da6334",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the earlier threshold resolves the full-rank case, while its locator factorization, three-seed vanishing lemma and two-seed correction lemma support the rich-site and injective-partner arguments in the new rank-zero analysis. Replacing this package would require reconstructing problem-specific mathematics, not merely changing imports. The earlier sharpness construction also establishes exactness, but is reused material rather than a separate discovery or award. The downstream contribution supplies a genuine hypothesis-removing argument, so the e",
+            "reason_hash": "e042b8435cc0db915ba489a61935a84c8c5616bb33b812ed8e7a5ebe7bccd3ca"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point attribution reserve. The demonstrated reuse merits band2, but does not establish the unusually strong impact required for band3. Return the remaining 33 points to the downstream contributor; the upfront payout remains unchanged. No additional issuance or recursive propagation occurs."
+      },
       "dependencies": [
         "pr-723-23b65d465dc5-22f953da6334"
       ],
       "report": "reports/pr-926-f27d1514ed23-5d250454f543.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T21:10:51.929Z",
+      "updatedAt": "2026-12-14T21:10:56.471Z",
       "commentId": 7707635768,
       "needsResume": true,
       "decidedAt": "2026-12-14T21:08:46.131Z"
