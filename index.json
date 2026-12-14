@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-684-f3896e2d5e28-201c2919a2c3",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the light-triple classification and left-junction lemma force the next state's weight to be at least 42 when the preceding triple weighs at most 36, supplying a decisive branch of the four-state bound 41. Separately, the credited record's bounded claim that six witnessed trail states have total weight at least 74 is applied through sixState and peel to establish both indexed laws. These specialized inputs would require substantial replacement arguments, not merely different imports. This is one award for the combined reuse, not separate awards f",
+            "reason_hash": "54b2ecb04a42eb13e6b089e2a5ac173e48d4fb2a15f892579ef1602b551e213b"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return 33 points to the downstream contributor. The demonstrated classification reuse and six-state block applications justify band2, but the evidence does not establish unusually strong impact warranting band3. The unused conjunction wrapper is not a basis for credit. No additional allocation is made for transitive foundations, overlapping restatements, citations, or routine concatenation. There is no demonstrated circular attribution or artificial splitting of the credited dependency. The upfront payout and fixed total b"
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-684-f3896e2d5e28-201c2919a2c3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:27:07.772Z",
+      "updatedAt": "2026-12-14T00:27:11.639Z",
       "commentId": 7679652101,
       "needsResume": true
     },
