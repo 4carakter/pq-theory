@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-622-6a7f26a819a4-809a7fd4db80",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "42",
+            "reason_excerpt": "The proof body of the downstream lower bound uses #576 substantively. The theorem is stated in #576's exact game, with its local definitions, win event and oracle model copied verbatim, so that the two theorems bracket the optimal advantage. The proof also uses #576's resample_cv lemma to resample one leaf's message cells and make the signed row independent of the others. It additionally uses honest_complete, the byte converters toB32/toBS with their inverses, fields_toSignature and card_B32_eq. This is more than routine infrastructure: the game and its codec are hard to replace, and the resam",
+            "reason_hash": "8d4dda9c84acd9a32af0de70b62a507893e26b715ab8d6eea65cdcf77331d79a"
+          },
+          {
+            "band": 1,
+            "id": "pr-424-2301422913d7-1ce9b12abfd4",
+            "points": "21",
+            "reason_excerpt": "The forger's search phase reuses #424's groverQ program with its query bound, together with the amplitude lemmas (groverQ_branch, grovState_marked, glue_psd, grovAB, main_grovAB_half). These give the (k+1/2)^2 h/(2^256-1) success bound over message cells. This saves a real Grover analysis and is verified as used in the proof body. The Grover search and its amplitude analysis are standard known mathematics, though, and the downstream result adapts them to a different game and does the original work of per-randomizer averaging and signing success itself. The use is therefore useful but replaceab",
+            "reason_hash": "6c7320e6653fa7c202d81999a0e93760b22919fd734ccaae5aff66867b58da2b"
+          }
+        ],
+        "reason": "Both eligible dependencies are verified as used in the proof body, so neither is citation-only. #576 is credited at band 2: the downstream theorem is stated in its game and uses its resampling lemma. #424 is credited at band 1 for reusable but standard Grover amplitude infrastructure. The total is 3 bands, within the global ceiling. Nothing here is unusually strong enough for band 3. The ineligible #382 averaging lemma, copied into the bundle, earns no allocation here. No claim is made about self-reuse or identity, and the award is judged on mathematical use only. The remaining reserve returns"
+      },
       "dependencies": [
         "pr-576-7178b9053949-fe2603bb8aac",
         "pr-424-2301422913d7-1ce9b12abfd4"
       ],
       "report": "reports/pr-622-6a7f26a819a4-809a7fd4db80.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T11:54:57.828Z",
+      "updatedAt": "2026-12-14T11:55:02.368Z",
       "commentId": 7695611083,
       "needsResume": true
     },
