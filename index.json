@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-862-5b50b7f68367-7e4a3690936d",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "15",
+            "reason_excerpt": "The downstream proof substantively calls this artifact's light-triple machinery: after42 uses light and left_junction to establish weight at least 42 after a triple of weight at most 36, and triple uses tripleLB through stepLane. These provide useful formal infrastructure for an actual case of the four-state proof. However, the selected six-state theorem's occurrence in (And.intro ... four42).2 is mathematically dispensable and earns no credit. The bounded earlier-record evidence does not establish unusually strong or independently novel impact for these helpers, so a modest infrastructure awa",
+            "reason_hash": "166d34898442fe5a19c4bb4915c54e2a3c7cd96373c1b578ad1198358b9f7d92"
+          }
+        ],
+        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The remaining 30 points return to the downstream contributor; the upfront payout is unchanged. Credit is for demonstrated helper reuse, not the artificial theorem wrapper, imports, citations, or inherited results counted separately. The downstream's new propagation argument remains its own contribution, and no circular or recursive attribution is awarded."
+      },
       "dependencies": [
         "pr-493-7821c862bc7b-8b0e4b393e76"
       ],
       "report": "reports/pr-862-5b50b7f68367-7e4a3690936d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T09:20:30.527Z",
+      "updatedAt": "2026-12-14T09:20:35.174Z",
       "commentId": 7687961726,
       "needsResume": true
     },
