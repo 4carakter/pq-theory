@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reed-Solomon curves: exact close-seed count (d/d0)(n/t) at (d - d0)t + 1 steps past for every divisor d0 of d, over every field",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-853-05bf2bab9da0-07b176e6d855.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T13:42:53.479Z",
+      "updatedAt": "2026-12-14T13:42:57.542Z",
       "commentId": 7696913963,
       "needsResume": true
     },
