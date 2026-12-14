@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-689-648aec2b4023-258f16b582f6",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-0846be7f612c-166b2b9d8ec3",
+            "points": "62",
+            "reason_excerpt": "Substantive theorem-level reuse: the downstream proof applies the exact full-field list law to X^(m+1) and X^(m+1)-X^m, then subtracts the resulting identities to supply the characteristic-divisible steps of its primitive-domain gap recursion. This is more than routine infrastructure or an import; replacing it requires independently proving the full-field sum-gap formula. The reused agreement-set lemmas support the same award, not additional allocations. Credit is for demonstrated formal reuse, not discovery of the classical subset-sum counts.",
+            "reason_hash": "3678f83aeef3f8fc52ba9e1040572864a5a808ccde5ddff75c57f4fd20c9a9cb"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence establishes a meaningful extension from the full field to the primitive domain, with new zero-splitting and recursion arguments rather than mere restatement. No artificial splitting, circular attribution, or duplicate award is demonstrated. Classical alternatives limit replaceability-based strength, and the evidence does not justify band3."
+      },
       "dependencies": [
         "pr-435-0846be7f612c-166b2b9d8ec3"
       ],
       "report": "reports/pr-689-648aec2b4023-258f16b582f6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T16:22:40.860Z",
+      "updatedAt": "2026-12-14T16:22:45.296Z",
       "commentId": 7702134307,
       "needsResume": true
     },
