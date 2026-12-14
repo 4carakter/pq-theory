@@ -15,13 +15,30 @@
       "title": "Summit T5.2/T5.4: cubic centre x^3 vs RS(q,3) exact agreement-3 list q.choose 3 below Johnson",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "130975",
+        "total_awarded": "130450",
+        "total_impact_points": "5280",
+        "total_initial_points": "125170",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20690",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-667-1181669eebb4-2e025e2d888a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:59:16.616Z",
+      "updatedAt": "2026-12-14T00:59:21.613Z",
       "commentId": 7683880180,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-686-201eba1e921e-9393b5ad0def",
