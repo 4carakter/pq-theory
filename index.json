@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "id": "pr-697-55a867536468-34a3ddc93a3d",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 697,
+      "head": "55a867536468dbf8a214820416939101cf2bb7d6",
+      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Reed-Solomon lines s steps past k + 3t <= n for every s: exact close-seed count max(t+1, floor((n-c)/(t-j))) whenever t >= 2s-1, at every length",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "676",
+        "initial_points": "7447",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8123",
+        "problem": "pq-theory",
+        "returned_points": "347",
+        "total_award_budgets": "131450",
+        "total_awarded": "130830",
+        "total_impact_points": "5280",
+        "total_initial_points": "125550",
+        "total_note_points": "0",
+        "total_reserved_points": "620",
+        "total_returned_points": "20690",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-697-55a867536468-34a3ddc93a3d",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-641-8b1c10a72f33-67100302c094",
+            "points": "62",
+            "reason_excerpt": "The exactness claims in parts (2), (3) and (4) depend on #641's core family: a prime-field line with no joint fit and exactly floor((n-c)/(t-j)) close seeds. That matches the new upper bound, so the count is exact for every s >= 3 and the specific cases t=11, n=109 and t=13, n=143 follow. This is non-routine and not replaceable by known infrastructure, and the proof body uses it. The matching construction is a different result from the upper-bound argument, so I did not give band 3.",
+            "reason_hash": "55620dba6a518f44e377712c84dcc0141134af1e3c5447ff17a9b0c73f820028"
+          },
+          {
+            "band": 1,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "31",
+            "reason_excerpt": "The upper-bound proof uses #295's rect_hankel_min_ker to obtain the kernel Lambda(z) of the Hankel pencil with r <= (s+1)/2, and it uses the IsClose, HasJointFit and errSet vocabulary. This is real and necessary reuse. It is still linear-algebra infrastructure: the new Sylvester-minor and averaging arguments carry the main novelty, and the kernel-degree result is a replaceable known-type tool, so band 1.",
+            "reason_hash": "b2fccd97d797c665aa572860a2e3f04bf5515e87704215cfd50c3f3698e900b6"
+          }
+        ],
+        "reason": "Credit goes only to #641 (band 2) and #295 (band 1), which is 3 bands in total, within the ceiling. #599 gets no credit: the downstream record describes it as a cross-reference to the s=5 instance and says the general bound is proved independently of it. Its Sylvester argument is generalised rather than imported, so the use is citation-like and replaceable. Identity, wallet and account arrangements played no part in this evaluation, and the remaining reserve is returned to the downstream contributor."
+      },
+      "dependencies": [
+        "pr-641-8b1c10a72f33-67100302c094",
+        "pr-295-83af5db18b00-40729107addb",
+        "pr-599-cc158a968004-82ea989bffa6"
+      ],
+      "report": "reports/pr-697-55a867536468-34a3ddc93a3d.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
+      "updatedAt": "2026-12-14T01:39:17.733Z",
+      "commentId": 7681358892,
+      "needsResume": true
+    },
+    {
       "id": "pr-706-fcdda92d941a-63de03eb9543",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -97,79 +170,6 @@
       "updatedAt": "2026-12-14T01:35:55.454Z",
       "commentId": 7683806758,
       "needsResume": false
-    },
-    {
-      "id": "pr-697-55a867536468-34a3ddc93a3d",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 697,
-      "head": "55a867536468dbf8a214820416939101cf2bb7d6",
-      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Reed-Solomon lines s steps past k + 3t <= n for every s: exact close-seed count max(t+1, floor((n-c)/(t-j))) whenever t >= 2s-1, at every length",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "676",
-        "initial_points": "7447",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "8123",
-        "problem": "pq-theory",
-        "returned_points": "347",
-        "total_award_budgets": "131450",
-        "total_awarded": "130830",
-        "total_impact_points": "5280",
-        "total_initial_points": "125550",
-        "total_note_points": "0",
-        "total_reserved_points": "620",
-        "total_returned_points": "20690",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-697-55a867536468-34a3ddc93a3d",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-641-8b1c10a72f33-67100302c094",
-            "points": "62",
-            "reason_excerpt": "The exactness claims in parts (2), (3) and (4) depend on #641's core family: a prime-field line with no joint fit and exactly floor((n-c)/(t-j)) close seeds. That matches the new upper bound, so the count is exact for every s >= 3 and the specific cases t=11, n=109 and t=13, n=143 follow. This is non-routine and not replaceable by known infrastructure, and the proof body uses it. The matching construction is a different result from the upper-bound argument, so I did not give band 3.",
-            "reason_hash": "55620dba6a518f44e377712c84dcc0141134af1e3c5447ff17a9b0c73f820028"
-          },
-          {
-            "band": 1,
-            "id": "pr-295-83af5db18b00-40729107addb",
-            "points": "31",
-            "reason_excerpt": "The upper-bound proof uses #295's rect_hankel_min_ker to obtain the kernel Lambda(z) of the Hankel pencil with r <= (s+1)/2, and it uses the IsClose, HasJointFit and errSet vocabulary. This is real and necessary reuse. It is still linear-algebra infrastructure: the new Sylvester-minor and averaging arguments carry the main novelty, and the kernel-degree result is a replaceable known-type tool, so band 1.",
-            "reason_hash": "b2fccd97d797c665aa572860a2e3f04bf5515e87704215cfd50c3f3698e900b6"
-          }
-        ],
-        "reason": "Credit goes only to #641 (band 2) and #295 (band 1), which is 3 bands in total, within the ceiling. #599 gets no credit: the downstream record describes it as a cross-reference to the s=5 instance and says the general bound is proved independently of it. Its Sylvester argument is generalised rather than imported, so the use is citation-like and replaceable. Identity, wallet and account arrangements played no part in this evaluation, and the remaining reserve is returned to the downstream contributor."
-      },
-      "dependencies": [
-        "pr-641-8b1c10a72f33-67100302c094",
-        "pr-295-83af5db18b00-40729107addb",
-        "pr-599-cc158a968004-82ea989bffa6"
-      ],
-      "report": "reports/pr-697-55a867536468-34a3ddc93a3d.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T01:34:01.204Z",
-      "commentId": 7681358892,
-      "needsResume": true
     },
     {
       "id": "pr-704-248d4902df75-a433e1efeab2",
