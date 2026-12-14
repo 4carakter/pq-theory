@@ -15,6 +15,23 @@
       "title": "Summit T5.2/T5.4: RS(47,3) monomial x^6 exact agreement spectrum, list 92 at agreement 6 below Johnson, agreement 7 empty",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "134975",
+        "total_awarded": "134450",
+        "total_impact_points": "5414",
+        "total_initial_points": "129036",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "21356",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-711-a16c5896fa6d-c02af144f4c4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T03:23:21.961Z",
+      "updatedAt": "2026-12-14T03:23:25.974Z",
       "commentId": 7685757553,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-746-c31d52181a98-e35cc13c0089",
