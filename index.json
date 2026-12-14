@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T1: a one-signature Grover forger with success at least q^2/2^134 in the adaptive upstream leanXMSS QROM game of #576 (lower bound)",
       "status": "credited",
-      "points": "260",
+      "points": "262",
       "walletTotalPoints": {
         "impact_points": "831",
         "initial_points": "8091",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-622-6a7f26a819a4-809a7fd4db80",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "63",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-622-6a7f26a819a4-809a7fd4db80.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T12:34:51.527Z",
+      "updatedAt": "2026-12-14T12:34:57.990Z",
       "commentId": 7695611083,
       "needsResume": true
     },
