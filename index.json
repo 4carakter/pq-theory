@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "pr-470-ea905f4b2eeb-c8cbf4ea15aa",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 470,
+      "head": "ea905f4b2eebe59c5979af423f120ae80cba18ce",
+      "wallet": "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5: spanning padding lemma, affine and tensor exact close-seed counts at every length n = mt + s",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-325-599a75e1b264-5b498a318351",
+        "pr-352-ca5fe288958e-ff60d64a720a"
+      ],
+      "report": "reports/pr-470-ea905f4b2eeb-c8cbf4ea15aa.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
+      "updatedAt": "2026-12-14T21:01:55.619Z",
+      "commentId": 7711799749,
+      "needsResume": true
+    },
+    {
       "id": "pr-926-f27d1514ed23-5d250454f543",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -90,32 +116,6 @@
       "commentId": 7709381753,
       "needsResume": false,
       "decidedAt": "2026-12-14T20:58:16.358Z"
-    },
-    {
-      "id": "pr-470-ea905f4b2eeb-c8cbf4ea15aa",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 470,
-      "head": "ea905f4b2eebe59c5979af423f120ae80cba18ce",
-      "wallet": "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5: spanning padding lemma, affine and tensor exact close-seed counts at every length n = mt + s",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-325-599a75e1b264-5b498a318351",
-        "pr-352-ca5fe288958e-ff60d64a720a"
-      ],
-      "report": "reports/pr-470-ea905f4b2eeb-c8cbf4ea15aa.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T20:57:35.161Z",
-      "commentId": 7711799749,
-      "needsResume": true
     },
     {
       "id": "pr-1115-f4dd283c9c65-1cc6e3147770",
