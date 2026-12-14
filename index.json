@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-804-af775a4290c6-60395c0f5dca",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "86",
+            "reason_excerpt": "PR #804 explicitly retains PR #576's exact single-user adaptive game, key decoupling, history runtime, and pullback tools, and the proof body imports a large number of #576's lemmas (XmssUpAdapt's LSU, Req, Out, Hist, goRun, goT, hRt, simHP, ed2_*, phaseA_rpow, winEv, winIdx, oAux, histU, kw_sl, ed2_eWM, pkc_*, VH, Hp, IsM0, aver_cg2, sum_M0_dW, stepC1a_rpow, auxOf, sgI_sh, res_Hp, x0b, avg_Sl, pfChLf, res_cl, di_chlf, hop_none_chlf, etc.). The downstream proof replaces only the Phase B comparison, C1 routing/freshness, and specializes C2 to a new stopped simulator, but every bridge equality, ",
+            "reason_hash": "c1b8a1d6f8a897a1196aa6a64409c7619854a53cc0e871ccf93c310de4a2114d"
+          }
+        ],
+        "reason": "PR #804 is an extension of PR #576 that retains #576's adaptive game, key decoupling, history runtime, and pullback tools, and reuses a large set of #576's named lemmas throughout the proof body. The new contribution (stopped coupling, hidden request-page induction, terminal verification estimate, exact stopping-law count, sharper grinding term) replaces only Phase B and C1/C2 routing; all upstream bridges and the Phase A / runtime scaffolding are inherited from #576. This constitutes substantive but not unusually strong reuse, warranting band 2. One band is allocated, within the global three-"
+      },
       "dependencies": [
         "pr-576-7178b9053949-fe2603bb8aac"
       ],
       "report": "reports/pr-804-af775a4290c6-60395c0f5dca.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49193223466",
-      "updatedAt": "2026-12-14T06:00:44.368Z",
+      "updatedAt": "2026-12-14T06:00:48.750Z",
       "commentId": 7686781444,
       "needsResume": true
     },
