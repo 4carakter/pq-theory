@@ -15,13 +15,30 @@
       "title": "Delsarte external-distance bound: covering radius at most the number of distinct nonzero dual weights, exact p-ary form",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "pq-theory",
+        "returned_points": "160",
+        "total_award_budgets": "150025",
+        "total_awarded": "149500",
+        "total_impact_points": "5904",
+        "total_initial_points": "143596",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23876",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-875-531b9c11301f-2280be97d7c4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T13:06:50.926Z",
+      "updatedAt": "2026-12-14T13:06:56.655Z",
       "commentId": 7688628899,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-881-f295490bccf4-b679fe380387",
