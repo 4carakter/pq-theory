@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T2.4: every four-state Keccak-f[1600] differential trail has weight at least 42 (up from 41): four affected slices outside the theta kernel",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "206",
         "initial_points": "2501",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-862-5b50b7f68367-7e4a3690936d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-862-5b50b7f68367-7e4a3690936d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T09:25:41.470Z",
+      "updatedAt": "2026-12-14T09:25:48.527Z",
       "commentId": 7687961726,
       "needsResume": true
     },
