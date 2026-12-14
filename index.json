@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4: Keccak-f[1600] trails: five states weigh at least 52, 3k+1 states 37k+7, 3k+2 states 37k+15, on PR #493's closure",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-966-1cd40741f0eb-0392f26131dd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T21:52:43.581Z",
+      "updatedAt": "2026-12-14T21:52:48.641Z",
       "commentId": 7695667557,
       "needsResume": true
     },
