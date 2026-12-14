@@ -20,13 +20,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-750-25ee114af6a6-a06064be03c8",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "120",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated: the downstream proof generalizes this artifact's tagged-runtime inequalities, query-weight induction and grinding-window methods, and reuses its coordinate shifts and chain/leaf resampling. Its adaptive chosen-leaf, chosen-message framework supplies mathematical machinery for the multi-user reduction, rather than merely a cited single-user bound. Exact artifact use was independently verified. Replacement would require reconstructing meaningful proof machinery, although the downstream adaptive-disclosure and target-selection argum",
+            "reason_hash": "6b1a47240840f54af4685993c4a5d5562439ea439adb95f25767a8f8bbd1033d"
+          }
+        ],
+        "reason": "Award two bands, totaling 120 points from the existing 180-point reserve. The bounded eligible excerpt establishes the earlier adaptive single-user result; the downstream record identifies concrete reuse of its methods and lemmas. This supports band2, but does not demonstrate unusually strong impact warranting band3. No artificial splitting, circular attribution or duplicate award is evidenced; transitive infrastructure is not separately credited. The remaining 60 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-576-7178b9053949-fe2603bb8aac"
       ],
       "report": "reports/pr-750-25ee114af6a6-a06064be03c8.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T03:38:18.027Z",
+      "updatedAt": "2026-12-14T03:38:21.632Z",
       "commentId": 7684676223,
       "needsResume": true
     },
