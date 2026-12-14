@@ -15,13 +15,30 @@
       "title": "Sharp full-grid agreement for multilinear extensions with exact adjacent-pair folding",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "28087",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "28404",
+        "problem": "pq-theory",
+        "returned_points": "5327",
+        "total_award_budgets": "130975",
+        "total_awarded": "130450",
+        "total_impact_points": "5280",
+        "total_initial_points": "125170",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20690",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-474-ccde7bafbaf6-7a174e07f2cc.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T01:01:56.927Z",
+      "updatedAt": "2026-12-14T01:02:01.788Z",
       "commentId": 7683913478,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-667-1181669eebb4-2e025e2d888a",
