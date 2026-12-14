@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Radius-two interleaved GRS (three checks): the sharp n-seed correlated-agreement threshold of #723 holds without its rank-minor hypothesis",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-723-23b65d465dc5-22f953da6334"
+      ],
       "report": "reports/pr-926-f27d1514ed23-5d250454f543.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T20:59:38.661Z",
+      "updatedAt": "2026-12-14T20:59:43.072Z",
       "commentId": 7707635768,
       "needsResume": true
     },
