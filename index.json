@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: equality classification and simultaneous sharpness for quadratic translate lists in RS(q,2) (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-952-05acb6c222f7-02edbd3513cd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T22:34:20.546Z",
+      "updatedAt": "2026-12-14T22:34:24.790Z",
       "commentId": 7709218747,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:34:24.790Z"
     },
     {
       "id": "pr-936-e8196ec0888f-1269abb45688",
