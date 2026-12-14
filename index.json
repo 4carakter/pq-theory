@@ -15,6 +15,23 @@
       "title": "Multi-user keyed sponge: exact optimal advantage and exact iff threshold for output-collision test optimality",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "149550",
+        "total_awarded": "149025",
+        "total_impact_points": "5904",
+        "total_initial_points": "143121",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23781",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-658-306d6a723974-6ec045e56425.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T12:41:23.882Z",
+      "updatedAt": "2026-12-14T12:41:28.160Z",
       "commentId": 7697021843,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-879-e119b0eadda6-b86626b7898e",
