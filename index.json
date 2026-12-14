@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-697-55a867536468-34a3ddc93a3d",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-641-8b1c10a72f33-67100302c094",
+            "points": "62",
+            "reason_excerpt": "The exactness claims in parts (2), (3) and (4) depend on #641's core family: a prime-field line with no joint fit and exactly floor((n-c)/(t-j)) close seeds. That matches the new upper bound, so the count is exact for every s >= 3 and the specific cases t=11, n=109 and t=13, n=143 follow. This is non-routine and not replaceable by known infrastructure, and the proof body uses it. The matching construction is a different result from the upper-bound argument, so I did not give band 3.",
+            "reason_hash": "55620dba6a518f44e377712c84dcc0141134af1e3c5447ff17a9b0c73f820028"
+          },
+          {
+            "band": 1,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "31",
+            "reason_excerpt": "The upper-bound proof uses #295's rect_hankel_min_ker to obtain the kernel Lambda(z) of the Hankel pencil with r <= (s+1)/2, and it uses the IsClose, HasJointFit and errSet vocabulary. This is real and necessary reuse. It is still linear-algebra infrastructure: the new Sylvester-minor and averaging arguments carry the main novelty, and the kernel-degree result is a replaceable known-type tool, so band 1.",
+            "reason_hash": "b2fccd97d797c665aa572860a2e3f04bf5515e87704215cfd50c3f3698e900b6"
+          }
+        ],
+        "reason": "Credit goes only to #641 (band 2) and #295 (band 1), which is 3 bands in total, within the ceiling. #599 gets no credit: the downstream record describes it as a cross-reference to the s=5 instance and says the general bound is proved independently of it. Its Sylvester argument is generalised rather than imported, so the use is citation-like and replaceable. Identity, wallet and account arrangements played no part in this evaluation, and the remaining reserve is returned to the downstream contributor."
+      },
       "dependencies": [
         "pr-641-8b1c10a72f33-67100302c094",
         "pr-295-83af5db18b00-40729107addb",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-697-55a867536468-34a3ddc93a3d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T01:33:50.920Z",
+      "updatedAt": "2026-12-14T01:33:55.051Z",
       "commentId": 7681358892,
       "needsResume": true
     },
