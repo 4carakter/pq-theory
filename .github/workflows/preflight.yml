@@ -50,7 +50,6 @@ jobs:
       OPEN_INTAKE_TARGET: ${{ vars.OPEN_INTAKE_TARGET || '' }}
       OPEN_INTAKE_TRIVIAL: ${{ vars.OPEN_INTAKE_TRIVIAL || '' }}
       OPEN_INTAKE_DUPLICATE: ${{ vars.OPEN_INTAKE_DUPLICATE || '' }}
-      OPEN_INTAKE_COOLDOWN: ${{ vars.OPEN_INTAKE_COOLDOWN || '' }}
       OPEN_INTAKE_TRIVIAL_THRESHOLD: ${{ vars.OPEN_INTAKE_TRIVIAL_THRESHOLD || '' }}
       OPEN_INTAKE_PROBE_SECONDS: ${{ vars.OPEN_INTAKE_PROBE_SECONDS || '' }}
       OPEN_INTAKE_SINCE: ${{ vars.OPEN_INTAKE_SINCE || '' }}
@@ -65,7 +64,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 89ed695652b57cce6ca75521db8d4b38dbdc7e40
+          ref: 1e33833283e021d5b97343f26c08482843436ad5
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
