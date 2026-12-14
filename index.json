@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-853-05bf2bab9da0-07b176e6d855",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-452-42030f749a27-ee73a6bd590f",
+            "points": "20",
+            "reason_excerpt": "The downstream theorem RSCurveDivisor.result gets its attainment half and its exactness from #452's radius_one_curves, part 2 at rho = 0. This is the prime-field composed curve of degree c d0 with no joint fit and exactly c m close seeds, at the matching step count. The downstream proof body uses this theorem directly (verified proof_body_use), and the exact maximum c m cannot be stated without it. The upper bound is not from #452: it is #812's bound, copied verbatim into the bundle. The downstream's own new step is small, namely noticing that the two bounds meet at rho = 0. The use is therefo",
+            "reason_hash": "922ff7311aaccbba8d06ce98028b03ff39986c074c17c7471a7660f9d4290034"
+          }
+        ],
+        "reason": "Only one eligible dependency, #452. Its construction is the necessary and non-trivially replaceable lower-bound half of the exact count, and the proof body uses it. The award is capped at band 2 because the upper half comes from #812, the downstream novelty is small, and only the rho = 0 case of #452 is used. No reserve is spent beyond this one band."
+      },
       "dependencies": [
         "pr-452-42030f749a27-ee73a6bd590f"
       ],
       "report": "reports/pr-853-05bf2bab9da0-07b176e6d855.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T13:50:39.279Z",
+      "updatedAt": "2026-12-14T13:50:44.151Z",
       "commentId": 7696913963,
       "needsResume": true
     },
