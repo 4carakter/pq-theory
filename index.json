@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "T2.5: Multi-user keyed sponge MAC: least-frequent tag optimal for existing-user new-message forgery, exact identity, strict gain over single-user baseline",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-986-8b4e446b92e1-a8d1981d469a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49367092157",
-      "updatedAt": "2026-12-14T22:59:17.654Z",
+      "updatedAt": "2026-12-14T22:59:21.840Z",
       "commentId": 7704674650,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:59:21.840Z"
     },
     {
       "id": "pr-975-8097952c9cfe-78cc90e03781",
