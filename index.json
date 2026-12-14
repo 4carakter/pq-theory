@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Reed-Solomon list size on the primitive domain F_q^*: q*L = C(q-1,d+1) + (q-1 or -1)*(-1)^(k+k/p)*C(q/p-1,k/p) for degree-(d+1) centres",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-435-0846be7f612c-166b2b9d8ec3"
+      ],
       "report": "reports/pr-689-648aec2b4023-258f16b582f6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T16:05:46.739Z",
+      "updatedAt": "2026-12-14T16:05:51.007Z",
       "commentId": 7702134307,
       "needsResume": true
     },
