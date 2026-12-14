@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4: every four-round Keccak-f[1600] differential trail has weight at least 41 (up from 40), with 74m+41 for 6m+4 states and 74m+4 for 6m+1 states",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-684-f3896e2d5e28-201c2919a2c3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:16:13.239Z",
+      "updatedAt": "2026-12-14T00:16:16.950Z",
       "commentId": 7679652101,
       "needsResume": true
     },
