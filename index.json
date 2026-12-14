@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "T1: Adaptive multi-user QROM strong unforgeability of upstream leanXMSS with adaptive raw-key disclosure",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-750-25ee114af6a6-a06064be03c8.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T03:30:17.466Z",
+      "updatedAt": "2026-12-14T03:30:21.597Z",
       "commentId": 7684676223,
       "needsResume": true
     },
