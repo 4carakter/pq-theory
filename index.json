@@ -15,6 +15,23 @@
       "title": "Orthogonal array characterization of dual distance: strength-t uniformity iff dual distance > t, exact p-ary form",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "pq-theory",
+        "returned_points": "160",
+        "total_award_budgets": "148350",
+        "total_awarded": "147760",
+        "total_impact_points": "5841",
+        "total_initial_points": "141919",
+        "total_note_points": "0",
+        "total_reserved_points": "590",
+        "total_returned_points": "23539",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-871-a993e046bc4a-1607affd6210.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T11:35:58.571Z",
+      "updatedAt": "2026-12-14T11:36:03.850Z",
       "commentId": 7688287338,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-622-6a7f26a819a4-809a7fd4db80",
