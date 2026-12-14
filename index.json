@@ -15,13 +15,30 @@
       "title": "Exact accountable-safety quorum budget: overlap 2q-n attained, honest intersection iff n+f<2q, safe-and-live quorum iff 3f<n",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3407",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3407",
+        "problem": "pq-theory",
+        "returned_points": "607",
+        "total_award_budgets": "147550",
+        "total_awarded": "147025",
+        "total_impact_points": "5841",
+        "total_initial_points": "141184",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23444",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-869-8a5fd6dc22fc-5e23ced6cf51.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49265571362",
-      "updatedAt": "2026-12-14T11:19:53.577Z",
+      "updatedAt": "2026-12-14T11:19:58.731Z",
       "commentId": 7695503104,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-876-8a2377eec59b-2d1b4519e7f2",
