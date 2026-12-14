@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1: Stopping-time adaptive QROM strong unforgeability of upstream leanXMSS with zero signing-slot loss",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "520",
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-576-7178b9053949-fe2603bb8aac"
       ],
       "report": "reports/pr-804-af775a4290c6-60395c0f5dca.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49193223466",
-      "updatedAt": "2026-12-14T05:59:16.343Z",
+      "updatedAt": "2026-12-14T05:59:20.565Z",
       "commentId": 7686781444,
       "needsResume": true
     },
