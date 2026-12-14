@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-750-25ee114af6a6-a06064be03c8",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 750,
+      "head": "25ee114af6a68b69b7948e2cbb0810662d2fabaf",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "T1: Adaptive multi-user QROM strong unforgeability of upstream leanXMSS with adaptive raw-key disclosure",
+      "status": "credited",
+      "points": "720",
+      "walletTotalPoints": {
+        "impact_points": "1892",
+        "initial_points": "21616",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23508",
+        "problem": "pq-theory",
+        "returned_points": "2996",
+        "total_award_budgets": "136825",
+        "total_awarded": "136120",
+        "total_impact_points": "5414",
+        "total_initial_points": "130706",
+        "total_note_points": "0",
+        "total_reserved_points": "705",
+        "total_returned_points": "21546",
+        "transferable": false
+      },
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-750-25ee114af6a6-a06064be03c8",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "120",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated: the downstream proof generalizes this artifact's tagged-runtime inequalities, query-weight induction and grinding-window methods, and reuses its coordinate shifts and chain/leaf resampling. Its adaptive chosen-leaf, chosen-message framework supplies mathematical machinery for the multi-user reduction, rather than merely a cited single-user bound. Exact artifact use was independently verified. Replacement would require reconstructing meaningful proof machinery, although the downstream adaptive-disclosure and target-selection argum",
+            "reason_hash": "6b1a47240840f54af4685993c4a5d5562439ea439adb95f25767a8f8bbd1033d"
+          }
+        ],
+        "reason": "Award two bands, totaling 120 points from the existing 180-point reserve. The bounded eligible excerpt establishes the earlier adaptive single-user result; the downstream record identifies concrete reuse of its methods and lemmas. This supports band2, but does not demonstrate unusually strong impact warranting band3. No artificial splitting, circular attribution or duplicate award is evidenced; transitive infrastructure is not separately credited. The remaining 60 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
+      "dependencies": [
+        "pr-576-7178b9053949-fe2603bb8aac"
+      ],
+      "report": "reports/pr-750-25ee114af6a6-a06064be03c8.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
+      "updatedAt": "2026-12-14T03:43:47.722Z",
+      "commentId": 7684676223,
+      "needsResume": true
+    },
+    {
       "id": "pr-757-0e22decaefe0-8348fb39f0d6",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -123,70 +187,6 @@
       "updatedAt": "2026-12-14T03:39:53.086Z",
       "commentId": 7684956243,
       "needsResume": false
-    },
-    {
-      "id": "pr-750-25ee114af6a6-a06064be03c8",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 750,
-      "head": "25ee114af6a68b69b7948e2cbb0810662d2fabaf",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "T1: Adaptive multi-user QROM strong unforgeability of upstream leanXMSS with adaptive raw-key disclosure",
-      "status": "credited",
-      "points": "720",
-      "walletTotalPoints": {
-        "impact_points": "1892",
-        "initial_points": "21616",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "23508",
-        "problem": "pq-theory",
-        "returned_points": "2996",
-        "total_award_budgets": "136825",
-        "total_awarded": "136120",
-        "total_impact_points": "5414",
-        "total_initial_points": "130706",
-        "total_note_points": "0",
-        "total_reserved_points": "705",
-        "total_returned_points": "21546",
-        "transferable": false
-      },
-      "awardBudget": "900",
-      "initialPaid": "720",
-      "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-750-25ee114af6a6-a06064be03c8",
-        "status": "provisional",
-        "budget": 180,
-        "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-576-7178b9053949-fe2603bb8aac",
-            "points": "120",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated: the downstream proof generalizes this artifact's tagged-runtime inequalities, query-weight induction and grinding-window methods, and reuses its coordinate shifts and chain/leaf resampling. Its adaptive chosen-leaf, chosen-message framework supplies mathematical machinery for the multi-user reduction, rather than merely a cited single-user bound. Exact artifact use was independently verified. Replacement would require reconstructing meaningful proof machinery, although the downstream adaptive-disclosure and target-selection argum",
-            "reason_hash": "6b1a47240840f54af4685993c4a5d5562439ea439adb95f25767a8f8bbd1033d"
-          }
-        ],
-        "reason": "Award two bands, totaling 120 points from the existing 180-point reserve. The bounded eligible excerpt establishes the earlier adaptive single-user result; the downstream record identifies concrete reuse of its methods and lemmas. This supports band2, but does not demonstrate unusually strong impact warranting band3. No artificial splitting, circular attribution or duplicate award is evidenced; transitive infrastructure is not separately credited. The remaining 60 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
-      },
-      "dependencies": [
-        "pr-576-7178b9053949-fe2603bb8aac"
-      ],
-      "report": "reports/pr-750-25ee114af6a6-a06064be03c8.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T03:38:25.996Z",
-      "commentId": 7684676223,
-      "needsResume": true
     },
     {
       "id": "pr-749-f54fe66be4fd-fd364cbf0677",
