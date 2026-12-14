@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reed-Solomon curves past the line condition: close seeds at most max(d(t+1), d n/(n-k-2t+1)) over every field, exactly d n/t one step past the line",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "738",
         "initial_points": "7829",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-812-631b21283ac4-6582c85368f7",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -69,7 +69,7 @@
       ],
       "report": "reports/pr-812-631b21283ac4-6582c85368f7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T08:52:57.730Z",
+      "updatedAt": "2026-12-14T08:53:03.639Z",
       "commentId": 7690532926,
       "needsResume": true
     },
