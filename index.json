@@ -15,6 +15,23 @@
       "title": "Summit T5.2/T5.4: quartic centre x^4 vs RS(q,2) exact agreement spectrum, agreement-4 list (q^2-1)/24 or (q-1)(q-11)/24 by -2 squareness",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "pq-theory",
+        "returned_points": "95",
+        "total_award_budgets": "129375",
+        "total_awarded": "128850",
+        "total_impact_points": "5188",
+        "total_initial_points": "123662",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20462",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-669-845da5c79dae-d634c9eb03da.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:16:47.878Z",
+      "updatedAt": "2026-12-14T00:16:51.465Z",
       "commentId": 7682488289,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-684-f3896e2d5e28-201c2919a2c3",
