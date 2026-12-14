@@ -15,13 +15,30 @@
       "title": "Summit T5 sparse Reed-Solomon evaluation budget: 2t geometric evaluations force a t-sparse word, 2t-1 never suffice",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3407",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3407",
+        "problem": "pq-theory",
+        "returned_points": "607",
+        "total_award_budgets": "138400",
+        "total_awarded": "137845",
+        "total_impact_points": "5534",
+        "total_initial_points": "132311",
+        "total_note_points": "0",
+        "total_reserved_points": "555",
+        "total_returned_points": "21891",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-772-5cce1a627015-d8659e233f4b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49189321278",
-      "updatedAt": "2026-12-14T04:18:54.167Z",
+      "updatedAt": "2026-12-14T04:18:59.079Z",
       "commentId": 7686449647,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-766-9ffa0cee5f22-962c3e08c209",
