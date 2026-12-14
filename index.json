@@ -15,6 +15,23 @@
       "title": "Summit T1.1: Query-profiled graph collisions in the compressed QROM",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "31812",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "32129",
+        "problem": "pq-theory",
+        "returned_points": "6072",
+        "total_award_budgets": "161275",
+        "total_awarded": "160750",
+        "total_impact_points": "6176",
+        "total_initial_points": "154574",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "25854",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-796-a773295fc301-0e567e183f1d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49273720130",
-      "updatedAt": "2026-12-14T19:42:48.447Z",
+      "updatedAt": "2026-12-14T19:42:52.649Z",
       "commentId": 7705885218,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-781-54f8c7e61c97-9c5f929668d3",
