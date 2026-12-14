@@ -15,13 +15,30 @@
       "title": "Summit T1/T2: exact bidirectional fixed-point search budget, fresh queries optimal",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1725",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1725",
+        "problem": "pq-theory",
+        "returned_points": "345",
+        "total_award_budgets": "133075",
+        "total_awarded": "132550",
+        "total_impact_points": "5393",
+        "total_initial_points": "127157",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "20997",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-729-a350345342c9-756a529a4964.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T02:39:17.954Z",
+      "updatedAt": "2026-12-14T02:39:22.630Z",
       "commentId": 7685064024,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-623-9bcec421c501-7e9b21f1ac5b",
