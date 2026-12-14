@@ -15,13 +15,30 @@
       "title": "Varshamov bound exact finite q-ary linear form over ZMod p: sum C(n-1,i)(p-1)^i < p^r gives linear code distance >= d",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "pq-theory",
+        "returned_points": "65",
+        "total_award_budgets": "144100",
+        "total_awarded": "143575",
+        "total_impact_points": "5733",
+        "total_initial_points": "137842",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "22862",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-840-7c400a58af30-73c07a03dd4e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T08:12:59.988Z",
+      "updatedAt": "2026-12-14T08:13:05.810Z",
       "commentId": 7687495891,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-843-510ca11c471c-664867bf0c3d",
