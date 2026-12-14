@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1: exact adaptive multi-target grinding failure frontier, best single target is optimal",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-674-12115c049e4c-2f09f18c409a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:10:59.402Z",
+      "updatedAt": "2026-12-14T00:11:02.445Z",
       "commentId": 7682050643,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-669-845da5c79dae-d634c9eb03da",
