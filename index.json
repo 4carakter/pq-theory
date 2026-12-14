@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5.2: five lines at the generalized Singleton radius exist iff the domain has one of three configurations; explicit tight domains for list size four",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-642-6b7478cc5cd3-8af188bf4a84",
+        "pr-581-cb35291dcf76-49586d9f2bfb",
+        "pr-678-2b73e02ae644-75a013e53798"
+      ],
       "report": "reports/pr-816-e4943cda14d7-60e45d40a97c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49198241604",
-      "updatedAt": "2026-12-14T07:01:31.612Z",
+      "updatedAt": "2026-12-14T07:01:36.626Z",
       "commentId": 7687215522,
       "needsResume": true
     },
