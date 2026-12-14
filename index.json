@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-689-648aec2b4023-258f16b582f6",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 689,
+      "head": "648aec2b40231bce478ce092841c14f7f0462da2",
+      "wallet": "0x25A928DBf631e3dE4487b6CaAdcE9c81702418Ba",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact Reed-Solomon list size on the primitive domain F_q^*: q*L = C(q-1,d+1) + (q-1 or -1)*(-1)^(k+k/p)*C(q/p-1,k/p) for degree-(d+1) centres",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2455",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2455",
+        "problem": "pq-theory",
+        "returned_points": "415",
+        "total_award_budgets": "156775",
+        "total_awarded": "156155",
+        "total_impact_points": "6114",
+        "total_initial_points": "150041",
+        "total_note_points": "0",
+        "total_reserved_points": "620",
+        "total_returned_points": "24921",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-689-648aec2b4023-258f16b582f6",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-0846be7f612c-166b2b9d8ec3",
+            "points": "62",
+            "reason_excerpt": "Substantive theorem-level reuse: the downstream proof applies the exact full-field list law to X^(m+1) and X^(m+1)-X^m, then subtracts the resulting identities to supply the characteristic-divisible steps of its primitive-domain gap recursion. This is more than routine infrastructure or an import; replacing it requires independently proving the full-field sum-gap formula. The reused agreement-set lemmas support the same award, not additional allocations. Credit is for demonstrated formal reuse, not discovery of the classical subset-sum counts.",
+            "reason_hash": "3678f83aeef3f8fc52ba9e1040572864a5a808ccde5ddff75c57f4fd20c9a9cb"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence establishes a meaningful extension from the full field to the primitive domain, with new zero-splitting and recursion arguments rather than mere restatement. No artificial splitting, circular attribution, or duplicate award is demonstrated. Classical alternatives limit replaceability-based strength, and the evidence does not justify band3."
+      },
+      "dependencies": [
+        "pr-435-0846be7f612c-166b2b9d8ec3"
+      ],
+      "report": "reports/pr-689-648aec2b4023-258f16b582f6.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
+      "updatedAt": "2026-12-14T16:28:52.092Z",
+      "commentId": 7702134307,
+      "needsResume": true
+    },
+    {
       "id": "pr-913-85594352e80d-579c7813a9f0",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -76,70 +140,6 @@
       "updatedAt": "2026-12-14T16:23:46.267Z",
       "commentId": 7703430712,
       "needsResume": false
-    },
-    {
-      "id": "pr-689-648aec2b4023-258f16b582f6",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 689,
-      "head": "648aec2b40231bce478ce092841c14f7f0462da2",
-      "wallet": "0x25A928DBf631e3dE4487b6CaAdcE9c81702418Ba",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact Reed-Solomon list size on the primitive domain F_q^*: q*L = C(q-1,d+1) + (q-1 or -1)*(-1)^(k+k/p)*C(q/p-1,k/p) for degree-(d+1) centres",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2455",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2455",
-        "problem": "pq-theory",
-        "returned_points": "415",
-        "total_award_budgets": "156775",
-        "total_awarded": "156155",
-        "total_impact_points": "6114",
-        "total_initial_points": "150041",
-        "total_note_points": "0",
-        "total_reserved_points": "620",
-        "total_returned_points": "24921",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-689-648aec2b4023-258f16b582f6",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-435-0846be7f612c-166b2b9d8ec3",
-            "points": "62",
-            "reason_excerpt": "Substantive theorem-level reuse: the downstream proof applies the exact full-field list law to X^(m+1) and X^(m+1)-X^m, then subtracts the resulting identities to supply the characteristic-divisible steps of its primitive-domain gap recursion. This is more than routine infrastructure or an import; replacing it requires independently proving the full-field sum-gap formula. The reused agreement-set lemmas support the same award, not additional allocations. Credit is for demonstrated formal reuse, not discovery of the classical subset-sum counts.",
-            "reason_hash": "3678f83aeef3f8fc52ba9e1040572864a5a808ccde5ddff75c57f4fd20c9a9cb"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence establishes a meaningful extension from the full field to the primitive domain, with new zero-splitting and recursion arguments rather than mere restatement. No artificial splitting, circular attribution, or duplicate award is demonstrated. Classical alternatives limit replaceability-based strength, and the evidence does not justify band3."
-      },
-      "dependencies": [
-        "pr-435-0846be7f612c-166b2b9d8ec3"
-      ],
-      "report": "reports/pr-689-648aec2b4023-258f16b582f6.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267318417",
-      "updatedAt": "2026-12-14T16:22:51.304Z",
-      "commentId": 7702134307,
-      "needsResume": true
     },
     {
       "id": "pr-911-22a8645a5af2-c0c87aace9f4",
