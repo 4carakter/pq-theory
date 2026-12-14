@@ -15,6 +15,23 @@
       "title": "Exact finite-alphabet commutator for singleton compressed-oracle recording",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "29587",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "29904",
+        "problem": "pq-theory",
+        "returned_points": "5627",
+        "total_award_budgets": "145900",
+        "total_awarded": "145375",
+        "total_impact_points": "5841",
+        "total_initial_points": "139534",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "23114",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-738-25772f0e251d-c87f2909211f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49253508755",
-      "updatedAt": "2026-12-14T09:46:05.267Z",
+      "updatedAt": "2026-12-14T09:46:09.535Z",
       "commentId": 7692551944,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-823-7feead0dafc4-122ee8b01ed7",
