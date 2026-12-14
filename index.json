@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5.3: a field with fewer than (n-2)(n-5) elements forces four codewords at the generalized Singleton radius on every domain of n points (dimension two)",
       "status": "credited",
-      "points": "260",
+      "points": "304",
       "walletTotalPoints": {
         "impact_points": "149",
         "initial_points": "2891",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-744-ddea7da2e762-bac3874d110f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "21",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-744-ddea7da2e762-bac3874d110f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T03:08:59.478Z",
+      "updatedAt": "2026-12-14T03:09:05.219Z",
       "commentId": 7685468122,
       "needsResume": true
     },
