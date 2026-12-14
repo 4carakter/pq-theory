@@ -15,6 +15,23 @@
       "title": "Summit T5 logUp lookup multiplicity challenge budget: m good challenges pin table multiplicities, m-1 never suffice, pole masking exact",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4607",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4607",
+        "problem": "pq-theory",
+        "returned_points": "847",
+        "total_award_budgets": "152925",
+        "total_awarded": "152400",
+        "total_impact_points": "5924",
+        "total_initial_points": "146476",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "24436",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-770-17d91770bbe5-f5dbd5e617b1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49267101800",
-      "updatedAt": "2026-12-14T14:25:47.884Z",
+      "updatedAt": "2026-12-14T14:25:52.878Z",
       "commentId": 7699755800,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-898-37a904a69b69-6941bdce9b0d",
