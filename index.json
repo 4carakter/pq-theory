@@ -13,13 +13,18 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reed-Solomon curves (d-1)t+s steps past k+(d+2)t<=n: d times the line count of close seeds, every s and every length",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-641-8b1c10a72f33-67100302c094",
+        "pr-460-3457a9b5492d-411b5c4a477d",
+        "pr-293-03f669a2f16e-7493ce9adf4e",
+        "pr-599-cc158a968004-82ea989bffa6"
+      ],
       "report": "reports/pr-685-41d0082e667a-a60fd51522d1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49162871002",
-      "updatedAt": "2026-12-14T00:20:55.568Z",
+      "updatedAt": "2026-12-14T00:20:59.544Z",
       "commentId": 7681405988,
       "needsResume": true
     },
