@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: every nine-round Keccak-f[1600] differential trail has weight at least 96",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-92-c3036d38492c-226234d37f41"
+      ],
       "report": "reports/pr-721-e41728a2e75a-305d7f77b770.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49165100263",
-      "updatedAt": "2026-12-14T02:19:03.422Z",
+      "updatedAt": "2026-12-14T02:19:07.170Z",
       "commentId": 7683290220,
       "needsResume": true
     },
