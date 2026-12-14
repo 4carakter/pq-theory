@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact withholding frontier for product Reed-Solomon row/column recovery: minimum d^2, extremal d x d subgrids, exact uniform sampling acceptance",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1282-f5b95cbd5fbf-3983fabc736c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49384888061",
-      "updatedAt": "2026-12-14T23:12:13.710Z",
+      "updatedAt": "2026-12-14T23:12:18.668Z",
       "commentId": 7705983176,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T23:12:18.668Z"
     },
     {
       "id": "pr-975-8097952c9cfe-78cc90e03781",
