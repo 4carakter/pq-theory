@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-929-b8dd46e43b02-f1cbb57a5d10",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-113-0bdcb39ea0f9-c09105ada2a6",
+            "points": "10",
+            "reason_excerpt": "The earlier record supplies the formal realization/pencil setting and root-polynomial lemmas actually used in the new construction: root_monic and root_natDegree establish the complement polynomial's degree bound, root_eval_eq_zero establishes its exact nonvanishing support, and root_eval supports the F_7 calculation. These are useful but replaceable infrastructure. Its substantive four-support criterion also proves the downstream larger-family obstruction, but that obstruction is a direct corollary explicitly excluded from the downstream novelty award. The new three-support construction does ",
+            "reason_hash": "d07e66805dc7bedbecd36a9ecb45d2b78f49f069946f546f4a83e003d25aa736"
+          }
+        ],
+        "reason": "Award one band, paying 10 points from the existing 30-point reserve. The eligible excerpt establishes the earlier result's scope: families of at least four disjoint supports are realizable exactly when their monic locators lie on an affine polynomial line. Verified proof-body use demonstrates useful infrastructure reuse, not merely citation, but does not establish stronger impact on the independently proved three-support construction and counterexample. No additional award is warranted for restating the earlier criterion's consequence or framing its sharpness. No artificial splitting, circular"
+      },
       "dependencies": [
         "pr-113-0bdcb39ea0f9-c09105ada2a6"
       ],
       "report": "reports/pr-929-b8dd46e43b02-f1cbb57a5d10.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49427699353",
-      "updatedAt": "2026-12-15T00:53:54.594Z",
+      "updatedAt": "2026-12-15T00:53:58.549Z",
       "commentId": 7714000382,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-14T09:19:08Z",
