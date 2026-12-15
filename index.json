@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: exact l1 proximity frontier for dimension-two Reed-Solomon lines, distance 2m+1 and unique radius m",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1171-17dac6a30641-ff25f22ca2ee.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T07:48:24.424Z",
+      "updatedAt": "2026-12-15T07:48:28.837Z",
       "commentId": 7704066464,
       "githubAuthorId": 281311359,
       "prCreatedAt": "2026-12-14T15:24:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:48:28.837Z"
     },
     {
       "id": "pr-1170-2b3519437ffb-c5f0259c7bc7",
