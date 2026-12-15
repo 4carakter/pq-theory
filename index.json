@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: Legendre centre x^23 vs RS(47,2) exact spectrum {0,1,2,3,23}, list 2 at 23, gaps 4..22 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-995-932b9c78b6af-5d6a2b16cacb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T02:56:05.163Z",
+      "updatedAt": "2026-12-15T02:56:08.699Z",
       "commentId": 7697666981,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T11:40:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:56:08.699Z"
     },
     {
       "id": "pr-1031-56689b387d78-4702e2783e29",
