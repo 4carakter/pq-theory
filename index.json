@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.5: SP 800-185 sponge domain separation exact frontier, length prefix necessary and sufficient, concat fiber |w|+1, 0 hypotheses",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1163-584fee4c779c-e3999fc745df.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T06:59:38.918Z",
+      "updatedAt": "2026-12-15T06:59:43.110Z",
       "commentId": 7703941570,
       "githubAuthorId": 282220552,
       "prCreatedAt": "2026-12-14T15:19:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T06:59:43.110Z"
     },
     {
       "id": "pr-1033-db901e703727-190f9f6d0798",
