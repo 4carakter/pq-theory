@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: packed Reed-Solomon sharing exact privacy, reconstruction and Byzantine-error frontier d = l + t, n >= d + 2e (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1170-2b3519437ffb-c5f0259c7bc7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T07:46:48.856Z",
+      "updatedAt": "2026-12-15T07:46:52.911Z",
       "commentId": 7704564375,
       "githubAuthorId": 280343319,
       "prCreatedAt": "2026-12-14T15:23:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:46:52.911Z"
     },
     {
       "id": "pr-1169-63c0f2d3bff2-3783c970f109",
