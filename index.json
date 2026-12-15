@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: exact deletion-channel list frontier for RS(p,2): translation-only above (p+1)/2, unique step-2 decoder at threshold",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1169-63c0f2d3bff2-3783c970f109.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T07:45:08.602Z",
+      "updatedAt": "2026-12-15T07:45:13.174Z",
       "commentId": 7704427339,
       "githubAuthorId": 282214097,
       "prCreatedAt": "2026-12-14T15:22:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:45:13.174Z"
     },
     {
       "id": "pr-1168-454c3105282a-3703c002c00a",
