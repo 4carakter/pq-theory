@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-929-b8dd46e43b02-f1cbb57a5d10",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 929,
+      "head": "b8dd46e43b02c2e2b816dd3391223411f5426d54",
+      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Reed-Solomon distance 3r: every three disjoint r-supports are realised, so the four-support hypothesis of #113's locator-pencil criterion is exact",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "154",
+        "initial_points": "663",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "817",
+        "problem": "pq-theory",
+        "returned_points": "43",
+        "total_award_budgets": "165750",
+        "total_awarded": "165195",
+        "total_impact_points": "6342",
+        "total_initial_points": "158853",
+        "total_note_points": "0",
+        "total_reserved_points": "555",
+        "total_returned_points": "26553",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-929-b8dd46e43b02-f1cbb57a5d10",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-113-0bdcb39ea0f9-c09105ada2a6",
+            "points": "10",
+            "reason_excerpt": "The earlier record supplies the formal realization/pencil setting and root-polynomial lemmas actually used in the new construction: root_monic and root_natDegree establish the complement polynomial's degree bound, root_eval_eq_zero establishes its exact nonvanishing support, and root_eval supports the F_7 calculation. These are useful but replaceable infrastructure. Its substantive four-support criterion also proves the downstream larger-family obstruction, but that obstruction is a direct corollary explicitly excluded from the downstream novelty award. The new three-support construction does ",
+            "reason_hash": "d07e66805dc7bedbecd36a9ecb45d2b78f49f069946f546f4a83e003d25aa736"
+          }
+        ],
+        "reason": "Award one band, paying 10 points from the existing 30-point reserve. The eligible excerpt establishes the earlier result's scope: families of at least four disjoint supports are realizable exactly when their monic locators lie on an affine polynomial line. Verified proof-body use demonstrates useful infrastructure reuse, not merely citation, but does not establish stronger impact on the independently proved three-support construction and counterexample. No additional award is warranted for restating the earlier criterion's consequence or framing its sharpness. No artificial splitting, circular"
+      },
+      "dependencies": [
+        "pr-113-0bdcb39ea0f9-c09105ada2a6"
+      ],
+      "report": "reports/pr-929-b8dd46e43b02-f1cbb57a5d10.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49427699353",
+      "updatedAt": "2026-12-15T01:04:03.473Z",
+      "commentId": 7714000382,
+      "githubAuthorId": 81772833,
+      "prCreatedAt": "2026-12-14T09:19:08Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T00:52:43.476Z"
+    },
+    {
       "id": "pr-698-8a036ea50e90-15d62231647e",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -100,73 +167,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-15T00:55:27.604Z"
-    },
-    {
-      "id": "pr-929-b8dd46e43b02-f1cbb57a5d10",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 929,
-      "head": "b8dd46e43b02c2e2b816dd3391223411f5426d54",
-      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Reed-Solomon distance 3r: every three disjoint r-supports are realised, so the four-support hypothesis of #113's locator-pencil criterion is exact",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "154",
-        "initial_points": "663",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "817",
-        "problem": "pq-theory",
-        "returned_points": "43",
-        "total_award_budgets": "165750",
-        "total_awarded": "165195",
-        "total_impact_points": "6342",
-        "total_initial_points": "158853",
-        "total_note_points": "0",
-        "total_reserved_points": "555",
-        "total_returned_points": "26553",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-929-b8dd46e43b02-f1cbb57a5d10",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-113-0bdcb39ea0f9-c09105ada2a6",
-            "points": "10",
-            "reason_excerpt": "The earlier record supplies the formal realization/pencil setting and root-polynomial lemmas actually used in the new construction: root_monic and root_natDegree establish the complement polynomial's degree bound, root_eval_eq_zero establishes its exact nonvanishing support, and root_eval supports the F_7 calculation. These are useful but replaceable infrastructure. Its substantive four-support criterion also proves the downstream larger-family obstruction, but that obstruction is a direct corollary explicitly excluded from the downstream novelty award. The new three-support construction does ",
-            "reason_hash": "d07e66805dc7bedbecd36a9ecb45d2b78f49f069946f546f4a83e003d25aa736"
-          }
-        ],
-        "reason": "Award one band, paying 10 points from the existing 30-point reserve. The eligible excerpt establishes the earlier result's scope: families of at least four disjoint supports are realizable exactly when their monic locators lie on an affine polynomial line. Verified proof-body use demonstrates useful infrastructure reuse, not merely citation, but does not establish stronger impact on the independently proved three-support construction and counterexample. No additional award is warranted for restating the earlier criterion's consequence or framing its sharpness. No artificial splitting, circular"
-      },
-      "dependencies": [
-        "pr-113-0bdcb39ea0f9-c09105ada2a6"
-      ],
-      "report": "reports/pr-929-b8dd46e43b02-f1cbb57a5d10.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49427699353",
-      "updatedAt": "2026-12-15T00:54:03.830Z",
-      "commentId": 7714000382,
-      "githubAuthorId": 81772833,
-      "prCreatedAt": "2026-12-14T09:19:08Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-15T00:52:43.476Z"
     },
     {
       "id": "pr-976-a1cf3f7b876d-339a38b3b703",
