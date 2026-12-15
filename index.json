@@ -15,6 +15,23 @@
       "title": "Reed-Solomon curves one step past the line, (d-1)t+1 steps past: exact close-seed count max(d(t+1), d floor(n/t)) at lengths t !| n with d(n mod t) < t",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "831",
+        "initial_points": "9263",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10094",
+        "problem": "pq-theory",
+        "returned_points": "443",
+        "total_award_budgets": "166550",
+        "total_awarded": "166025",
+        "total_impact_points": "6352",
+        "total_initial_points": "159673",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "26733",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-812-631b21283ac4-6582c85368f7",
@@ -23,12 +40,12 @@
       ],
       "report": "reports/pr-1026-5fe63860b616-42c61f3a2d43.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T01:37:33.734Z",
+      "updatedAt": "2026-12-15T01:37:39.168Z",
       "commentId": 7699379140,
       "githubAuthorId": 96648441,
       "prCreatedAt": "2026-12-14T12:46:14Z",
       "failureKind": "jury-rejection",
-      "needsResume": true,
+      "needsResume": false,
       "decidedAt": "2026-12-15T01:37:33.734Z"
     },
     {
