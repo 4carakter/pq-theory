@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1.3: expandable-message length frontier exact: contiguous unique stage increments are exactly powers of two, span cap 2^k-1 sharp",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1107-4cfb956a5184-82b7a01b3538.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436668596",
-      "updatedAt": "2026-12-15T03:31:16.765Z",
+      "updatedAt": "2026-12-15T03:31:21.011Z",
       "commentId": 7703734302,
       "githubAuthorId": 280255806,
       "prCreatedAt": "2026-12-14T15:05:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T03:31:21.011Z"
     },
     {
       "id": "pr-1103-e6d79ad256ef-735faecf5427",
