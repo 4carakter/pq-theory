@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reed-Solomon distance 3r: every three disjoint r-supports are realised, so the four-support hypothesis of #113's locator-pencil criterion is exact",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-113-0bdcb39ea0f9-c09105ada2a6"
+      ],
       "report": "reports/pr-929-b8dd46e43b02-f1cbb57a5d10.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49427699353",
-      "updatedAt": "2026-12-15T00:44:52.068Z",
+      "updatedAt": "2026-12-15T00:44:56.541Z",
       "commentId": 7714000382,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-14T09:19:08Z",
