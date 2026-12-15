@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Feed-forward compression exact frontier: unique fixed point and collision law for Davies-Meyer and Miyaguchi-Preneel",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1142-5108463a851c-f553212ba558.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T05:30:06.484Z",
+      "updatedAt": "2026-12-15T05:30:10.768Z",
       "commentId": 7703804566,
       "githubAuthorId": 280342180,
       "prCreatedAt": "2026-12-14T15:15:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T05:30:10.768Z"
     },
     {
       "id": "pr-1148-ecb9fdd9053a-1ee25af49fa2",
