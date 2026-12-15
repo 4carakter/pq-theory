@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "T1.5 WOTS+C one-time QROM unforgeability without the n w^2 factor: forgery <= 26 (q+w+1)^2 / |Y|",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1045-b31814371e43-121cfe1719d0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T01:44:34.773Z",
+      "updatedAt": "2026-12-15T01:44:39.010Z",
       "commentId": 7700486604,
       "githubAuthorId": 24326482,
       "prCreatedAt": "2026-12-14T13:25:43Z",
