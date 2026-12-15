@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: exact Lee-metric spectrum of dimension-two Reed-Solomon codes, list cliff and minimizers",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1135-6201f4dec1c7-90c3ef3de670.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T05:02:54.192Z",
+      "updatedAt": "2026-12-15T05:02:58.124Z",
       "commentId": 7705433373,
       "githubAuthorId": 280393514,
       "prCreatedAt": "2026-12-14T15:14:01Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T05:02:58.124Z"
     },
     {
       "id": "pr-1130-54f28133a254-d86da9952cc7",
