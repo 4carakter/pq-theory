@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1/T1.2: Hellman chain-table coverage frontier exact: m stored endpoints of chain length t cover at most m*t targets, equality iff no merges",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1175-c19fb05abd4b-8ad255f0954c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T08:01:50.661Z",
+      "updatedAt": "2026-12-15T08:01:54.753Z",
       "commentId": 7706098418,
       "githubAuthorId": 279673904,
       "prCreatedAt": "2026-12-14T15:25:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:01:54.753Z"
     },
     {
       "id": "pr-1174-44e6853b9050-dcc3a787c05e",
