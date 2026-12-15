@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: Keccak theta-chi stationary slices are exactly the 32 constant-row slices (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1117-6b367ef9dbbc-09d924dfa349.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436668596",
-      "updatedAt": "2026-12-15T03:55:10.683Z",
+      "updatedAt": "2026-12-15T03:55:14.489Z",
       "commentId": 7703622690,
       "githubAuthorId": 280340998,
       "prCreatedAt": "2026-12-14T15:07:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T03:55:14.489Z"
     },
     {
       "id": "pr-1118-81782735869f-02f2e6b3ef5a",
