@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: Keccak chi resiliency exact - no chi component 1-resilient, inverse chi iff mask has no cyclic consecutive zeros, 11 masks (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1124-0d1ee8751cab-fba01c8afdb1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436668596",
-      "updatedAt": "2026-12-15T04:25:31.973Z",
+      "updatedAt": "2026-12-15T04:25:35.693Z",
       "commentId": 7703725575,
       "githubAuthorId": 280568489,
       "prCreatedAt": "2026-12-14T15:09:56Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T04:25:35.693Z"
     },
     {
       "id": "pr-1123-70f640878aef-690205e2f156",
