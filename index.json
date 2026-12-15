@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1.5: exact Lamport one-time-signature reuse frontier: q signatures forge exactly 2^mixed messages, two forge 2^dist",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1157-98395efdb560-3e8318664560.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T06:24:13.341Z",
+      "updatedAt": "2026-12-15T06:24:17.652Z",
       "commentId": 7704082140,
       "githubAuthorId": 283519863,
       "prCreatedAt": "2026-12-14T15:18:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T06:24:17.652Z"
     },
     {
       "id": "pr-1154-c39ceb5879b1-e7ba1baad055",
