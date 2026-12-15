@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reed-Solomon curves one step past the line, (d-1)t+1 steps past: exact close-seed count max(d(t+1), d floor(n/t)) at lengths t !| n with d(n mod t) < t",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,11 +23,13 @@
       ],
       "report": "reports/pr-1026-5fe63860b616-42c61f3a2d43.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T01:37:29.884Z",
+      "updatedAt": "2026-12-15T01:37:33.734Z",
       "commentId": 7699379140,
       "githubAuthorId": 96648441,
       "prCreatedAt": "2026-12-14T12:46:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T01:37:33.734Z"
     },
     {
       "id": "pr-1015-343cd0c4472f-3d2955bb57f1",
