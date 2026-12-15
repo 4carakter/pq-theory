@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: exact RS local-list query frontier, partial-observation decoder list at most C(q,k), equality classified, threshold dichotomy below k",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1153-ff147042f121-b536b9fcbe9d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T06:21:06.503Z",
+      "updatedAt": "2026-12-15T06:21:10.395Z",
       "commentId": 7704238865,
       "githubAuthorId": 281311637,
       "prCreatedAt": "2026-12-14T15:18:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T06:21:10.395Z"
     },
     {
       "id": "pr-1027-e59af0bc886b-e985b30125ac",
