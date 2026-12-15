@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Keccak chi iteration dynamics: order four, sparse chi-squared closed form, period taxonomy",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1132-a58dfe7c03a2-97512e62192e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T04:59:00.697Z",
+      "updatedAt": "2026-12-15T04:59:04.616Z",
       "commentId": 7704105713,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-14T15:13:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T04:59:04.616Z"
     },
     {
       "id": "pr-1130-54f28133a254-d86da9952cc7",
