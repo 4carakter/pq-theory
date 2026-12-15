@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: centre x^12 vs RS(73,2) exact spectrum [0, 1, 2, 3, 12], list 6 at 12 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1070-5b2d8494c67c-612b71d0679f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T08:57:22.845Z",
+      "updatedAt": "2026-12-15T08:57:27.514Z",
       "commentId": 7705969643,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T14:17:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:57:27.514Z"
     },
     {
       "id": "pr-1208-febcdd4085e6-daf77ddd643a",
