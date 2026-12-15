@@ -20,13 +20,30 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "80",
+            "reason_excerpt": "Verified substantive use includes coherent tagged pullback and query-accounting lemmas, indexed hybrid comparison, and the compressed-oracle search interface. Its upstream completeness conjunct also verifies an optional certificate on the recovered hypertree root. These are useful but replaceable infrastructure and correctness components; the earlier single-user security bound does not establish the downstream adaptive multi-user hypertree bound. This supports modest infrastructure impact, not discovery credit or a higher band.",
+            "reason_hash": "28fbd9085f4d6b1e5adc8c9c14cb59c8e25891294fae3f7b4f49d513fdadb24f"
+          }
+        ],
+        "reason": "Award one band, transferring 80 points from the existing 240-point reserve. The evidence identifies concrete mathematical reuse beyond citation or import, but does not demonstrate unusually consequential or nonroutine reuse warranting additional bands. Transitive utilities and optional certificate correctness are not counted as separate awards. The remaining 160 points return to the downstream contributor; the 960-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-576-7178b9053949-fe2603bb8aac"
       ],
       "report": "reports/pr-1037-8c78f0d7bb0d-f52a8ae5c4bf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T02:34:39.069Z",
+      "updatedAt": "2026-12-15T02:34:42.192Z",
       "commentId": 7699843959,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-14T13:04:32Z",
