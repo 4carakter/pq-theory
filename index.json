@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.5: Sakura tree-hash frame-bit frontier exact, one bit iff ambiguity-free, unframed structural collision for every node function (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1094-a67b2cca1fb2-fd6c9d204a03.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T02:27:23.587Z",
+      "updatedAt": "2026-12-15T02:27:27.372Z",
       "commentId": 7704942336,
       "githubAuthorId": 280332885,
       "prCreatedAt": "2026-12-14T14:58:17Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:27:27.372Z"
     },
     {
       "id": "pr-987-2dd1d100709e-fc70a9108a22",
