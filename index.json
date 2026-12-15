@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: Reed-Solomon dimension-two monomial automorphisms are exactly Möbius maps with denominator multiplier (exact iff, any field, any evaluation set)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1160-ab43bf3a384d-8e7891b56410.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T07:24:13.800Z",
+      "updatedAt": "2026-12-15T07:24:17.808Z",
       "commentId": 7726594790,
       "githubAuthorId": 283393299,
       "prCreatedAt": "2026-12-14T15:19:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:24:17.808Z"
     },
     {
       "id": "pr-1036-6572ebfceff0-d3ed76a3ef06",
