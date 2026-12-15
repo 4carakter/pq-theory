@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "T5 tropical polynomial root frontier: at most d roots, extremal iff strictly convex with forced roots and attaining pairs (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1194-8a45522ba7af-71320020c865.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49463550127",
-      "updatedAt": "2026-12-15T08:35:31.952Z",
+      "updatedAt": "2026-12-15T08:35:36.189Z",
       "commentId": 7704248506,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-14T15:29:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:35:36.189Z"
     },
     {
       "id": "pr-1064-50a75116f968-e01076540c2f",
