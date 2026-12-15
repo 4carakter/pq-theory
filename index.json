@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T1: Adaptive multi-user XMSS^MT QROM strong unforgeability with whole-user disclosure and no signing-slot loss",
       "status": "credited",
-      "points": "960",
+      "points": "1120",
       "walletTotalPoints": {
         "impact_points": "2140",
         "initial_points": "23200",
@@ -35,15 +35,15 @@
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "160",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
-        "status": "provisional",
+        "status": "settled",
         "budget": 240,
         "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "80",
+        "returned_points": "160",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1037-8c78f0d7bb0d-f52a8ae5c4bf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T02:44:20.171Z",
+      "updatedAt": "2026-12-15T02:44:24.882Z",
       "commentId": 7699843959,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-14T13:04:32Z",
