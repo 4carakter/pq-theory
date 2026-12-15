@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 1037,
+      "head": "8c78f0d7bb0d903f0f44125fe4f1bd9a084df7f4",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T1: Adaptive multi-user XMSS^MT QROM strong unforgeability with whole-user disclosure and no signing-slot loss",
+      "status": "credited",
+      "points": "960",
+      "walletTotalPoints": {
+        "impact_points": "2140",
+        "initial_points": "23200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "25340",
+        "problem": "pq-theory",
+        "returned_points": "3100",
+        "total_award_budgets": "172025",
+        "total_awarded": "171130",
+        "total_impact_points": "6352",
+        "total_initial_points": "164778",
+        "total_note_points": "0",
+        "total_reserved_points": "895",
+        "total_returned_points": "27458",
+        "transferable": false
+      },
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-576-7178b9053949-fe2603bb8aac",
+            "points": "80",
+            "reason_excerpt": "Verified substantive use includes coherent tagged pullback and query-accounting lemmas, indexed hybrid comparison, and the compressed-oracle search interface. Its upstream completeness conjunct also verifies an optional certificate on the recovered hypertree root. These are useful but replaceable infrastructure and correctness components; the earlier single-user security bound does not establish the downstream adaptive multi-user hypertree bound. This supports modest infrastructure impact, not discovery credit or a higher band.",
+            "reason_hash": "28fbd9085f4d6b1e5adc8c9c14cb59c8e25891294fae3f7b4f49d513fdadb24f"
+          }
+        ],
+        "reason": "Award one band, transferring 80 points from the existing 240-point reserve. The evidence identifies concrete mathematical reuse beyond citation or import, but does not demonstrate unusually consequential or nonroutine reuse warranting additional bands. Transitive utilities and optional certificate correctness are not counted as separate awards. The remaining 160 points return to the downstream contributor; the 960-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
+      "dependencies": [
+        "pr-576-7178b9053949-fe2603bb8aac"
+      ],
+      "report": "reports/pr-1037-8c78f0d7bb0d-f52a8ae5c4bf.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
+      "updatedAt": "2026-12-15T02:43:22.533Z",
+      "commentId": 7699843959,
+      "githubAuthorId": 94739453,
+      "prCreatedAt": "2026-12-14T13:04:32Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:33:05.315Z"
+    },
+    {
       "id": "pr-748-12744066e185-f1970d13a8f7",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -166,73 +233,6 @@
       "prCreatedAt": "2026-12-14T15:03:57Z",
       "needsResume": false,
       "decidedAt": "2026-12-15T02:35:15.704Z"
-    },
-    {
-      "id": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 1037,
-      "head": "8c78f0d7bb0d903f0f44125fe4f1bd9a084df7f4",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T1: Adaptive multi-user XMSS^MT QROM strong unforgeability with whole-user disclosure and no signing-slot loss",
-      "status": "credited",
-      "points": "960",
-      "walletTotalPoints": {
-        "impact_points": "2140",
-        "initial_points": "23200",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "25340",
-        "problem": "pq-theory",
-        "returned_points": "3100",
-        "total_award_budgets": "172025",
-        "total_awarded": "171130",
-        "total_impact_points": "6352",
-        "total_initial_points": "164778",
-        "total_note_points": "0",
-        "total_reserved_points": "895",
-        "total_returned_points": "27458",
-        "transferable": false
-      },
-      "awardBudget": "1200",
-      "initialPaid": "960",
-      "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1037-8c78f0d7bb0d-f52a8ae5c4bf",
-        "status": "provisional",
-        "budget": 240,
-        "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-576-7178b9053949-fe2603bb8aac",
-            "points": "80",
-            "reason_excerpt": "Verified substantive use includes coherent tagged pullback and query-accounting lemmas, indexed hybrid comparison, and the compressed-oracle search interface. Its upstream completeness conjunct also verifies an optional certificate on the recovered hypertree root. These are useful but replaceable infrastructure and correctness components; the earlier single-user security bound does not establish the downstream adaptive multi-user hypertree bound. This supports modest infrastructure impact, not discovery credit or a higher band.",
-            "reason_hash": "28fbd9085f4d6b1e5adc8c9c14cb59c8e25891294fae3f7b4f49d513fdadb24f"
-          }
-        ],
-        "reason": "Award one band, transferring 80 points from the existing 240-point reserve. The evidence identifies concrete mathematical reuse beyond citation or import, but does not demonstrate unusually consequential or nonroutine reuse warranting additional bands. Transitive utilities and optional certificate correctness are not counted as separate awards. The remaining 160 points return to the downstream contributor; the 960-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
-      },
-      "dependencies": [
-        "pr-576-7178b9053949-fe2603bb8aac"
-      ],
-      "report": "reports/pr-1037-8c78f0d7bb0d-f52a8ae5c4bf.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436495379",
-      "updatedAt": "2026-12-15T02:34:47.002Z",
-      "commentId": 7699843959,
-      "githubAuthorId": 94739453,
-      "prCreatedAt": "2026-12-14T13:04:32Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-15T02:33:05.315Z"
     },
     {
       "id": "pr-1101-5c57539fea1b-be81c303699e",
