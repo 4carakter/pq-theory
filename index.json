@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: quadratic centre vs dimension-two Reed-Solomon over Z/16 exact spectrum {0,2,4}, maximizer classification, list cliff 32",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1164-48e67d737e07-5f9360a51f91.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49451515442",
-      "updatedAt": "2026-12-15T07:02:46.401Z",
+      "updatedAt": "2026-12-15T07:02:50.702Z",
       "commentId": 7704252783,
       "githubAuthorId": 282221833,
       "prCreatedAt": "2026-12-14T15:19:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:02:50.702Z"
     },
     {
       "id": "pr-1035-b7f36c2a31ef-47433a105a99",
