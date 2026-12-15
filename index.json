@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reed-Solomon distance 3r: every three disjoint r-supports are realised, so the four-support hypothesis of #113's locator-pencil criterion is exact",
       "status": "credited",
-      "points": "120",
+      "points": "140",
       "walletTotalPoints": {
         "impact_points": "154",
         "initial_points": "663",
@@ -35,15 +35,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "20",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-929-b8dd46e43b02-f1cbb57a5d10",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "10",
+        "returned_points": "20",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-929-b8dd46e43b02-f1cbb57a5d10.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49427699353",
-      "updatedAt": "2026-12-15T01:04:57.741Z",
+      "updatedAt": "2026-12-15T01:05:02.622Z",
       "commentId": 7714000382,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-14T09:19:08Z",
