@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "T1.1: exact biased-oracle collision frontier, extremal distributions have at most one partial atom",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1126-cc931a688742-b474ffe0b890.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436668596",
-      "updatedAt": "2026-12-15T04:27:03.527Z",
+      "updatedAt": "2026-12-15T04:27:07.310Z",
       "commentId": 7705467076,
       "githubAuthorId": 280231989,
       "prCreatedAt": "2026-12-14T15:11:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T04:27:07.310Z"
     },
     {
       "id": "pr-1124-0d1ee8751cab-fba01c8afdb1",
