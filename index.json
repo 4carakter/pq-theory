@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: leading-zero centre vs RS(2^m,2) exact spectrum gap, horizontal census 2^(m-1-c), maximizer and distance",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1109-cded071f4173-dcb3eab83582.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49436668596",
-      "updatedAt": "2026-12-15T03:44:39.695Z",
+      "updatedAt": "2026-12-15T03:44:43.362Z",
       "commentId": 7703750812,
       "githubAuthorId": 280389953,
       "prCreatedAt": "2026-12-14T15:05:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T03:44:43.362Z"
     },
     {
       "id": "pr-1111-bfe4801dd1a8-a4990d6cfddd",
