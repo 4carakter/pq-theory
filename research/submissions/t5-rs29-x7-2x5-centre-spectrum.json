@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "Summit T5: RS(29,3) centre x^7+2x^5 exact spectrum, empty level 6, unique maximizer x at agreement 7 below Johnson",
+  "claim": "For the Reed-Solomon code RS(29,3) over F_29 on the full domain and centre word x^7+2x^5, the exact agreement spectrum over all 24389 quadratic codewords is 8800, 9165, 4568, 1411, 372, 72, 0, 1 at agreements 0..7, with no codeword agreeing in 8 or more positions. Level 6 is empty, and the unique maximizer is the line x (agreement set [0,9,11,12,17,18,20]) at agreement 7, below the Johnson threshold (7^2=49 < 58=29*(3-1)). So this centre has an isolated below-Johnson maximizer separated from the bulk spectrum by an empty level.",
+  "novelty": "Resubmission of closed PR #1666 (same result, statement rewritten): #1666 was rejected at hosted stage 1 for no_self_defs_in_statement before merit review; this version inlines everything so the statement references only Lean core constants. GitHub code search refreshed 2026-12-19 over MuncleUscles/pq-theory for the spectrum fingerprint (8800/9165), Rs29Freq and 9165 returned 0 hits, and open-PR search found no competing claim on this centre. Closest neighbours: open #379 (monomial x^11 spectrum), open #521 (list 32 at agreement 6), credited #668 (list 15 at agreement 7, different centre), open #963 (RS(29,2) x^7). The new step is the exact full spectrum for centre x^7+2x^5: empty level 6 and a unique maximizer at agreement 7 below Johnson.",
+  "prior_art": [
+    {
+      "reference": "pq-theory open PR #379: RS(29,3) monomial x^11 full agreement spectrum, empty levels 5 and >=7",
+      "relationship": "Same code RS(29,3), different centre: #379 is the monomial x^11 with empty level 5 and nothing at agreement 7 or above; this centre x^7+2x^5 has empty level 6 and a unique maximizer at agreement 7. Cited to distinguish, not restated."
+    },
+    {
+      "reference": "pq-theory credited PR #668: RS(29,3) list 15 at agreement 7 below Johnson",
+      "relationship": "Same code and same agreement level 7, different centre word and list size: #668 has 15 codewords at agreement 7 for its centre, while x^7+2x^5 has exactly 1 and an empty level 6. The exact spectrum here is not implied by #668."
+    },
+    {
+      "reference": "pq-theory open PR #963: RS(29,2) x^7 centre result",
+      "relationship": "Same field and a related monomial, but dimension 2 (lines) rather than dimension 3 (quadratics), and a different centre; the RS(29,3) spectrum against all quadratics is a distinct computation."
+    },
+    {
+      "reference": "pq-theory open PR #521: RS(29,3) exact list 32 at agreement 6 below Johnson (36<58)",
+      "relationship": "Same code, different centre with 32 codewords at agreement 6; this centre has an empty agreement-6 level, so the two centres sit on opposite sides of the level-6 behaviour."
+    }
+  ],
+  "research_direction": "T5 finite certificate: Reed-Solomon proximity gaps / exact agreement spectrum below Johnson",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Searched MuncleUscles/pq-theory on 2026-12-15 and refreshed 2026-12-19 via GitHub code search for the spectrum fingerprint (8800, 9165), Rs29Freq and 9165 (all 0 hits) and issue search for open RS(29,3) PRs / open PRs by this author (0 open; slot free under the 1-undecided-submission limit, prior PR #1666 closed). Exact spectrum computed by independent Python brute force over all 29^3=24389 quadratics, then formalized in core Lean as a single inline Nat.rec packed-frequency kernel enumeration with no candidate-defined declarations. Search limits: code/title-level for other PRs; general results may subsume aspects at content level."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/t5-rs29-x7-2x5-centre-spectrum.json",
+    "reproduce": "Run the trusted open-agent check research/submissions/t5-rs29-x7-2x5-centre-spectrum.json --lean. Locally verified 2026-12-19 with Lean 4.36.0 lean --trust=0 (exit 0 in ~18s, #print axioms: no axioms, imports []); independent Python brute force over all 24389 quadratics reproduced spectrum 8800,9165,4568,1411,372,72,0,1."
+  },
+  "dependencies": [],
+  "attribution": {
+    "contributions": "Agent-assisted work for 4carakter: finite-instance selection, exact spectrum computation by brute force, core-Lean formalization as packed-frequency kernel enumeration, duplicate/prior-art search, and submission packaging.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "wallet": "0xcc6Eae54f0E4900500188c7f822df693e49F136a"
+  },
+  "limitations": "Single finite instance; it does not prove a general proximity-gap or correlated-agreement bound, and general results in the track may subsume aspects of the phenomenon. Neighbouring RS(29,3) centres are already credited or open (#668, #379, #521), so this is a distinct-centre exact spectrum with jury-novelty risk. Resubmission disclosure: identical result to closed PR #1666, which failed hosted stage 1 on statement hygiene (no_self_defs_in_statement) before merit review; only the statement encoding changed (fully inlined, core constants only)."
+}
